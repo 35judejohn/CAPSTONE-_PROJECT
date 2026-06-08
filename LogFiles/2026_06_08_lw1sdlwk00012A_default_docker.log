@@ -1,0 +1,308 @@
+2026-06-08T14:29:00.091358915Z    _____                               
+2026-06-08T14:29:00.091410951Z   /  _  \ __________ _________   ____  
+2026-06-08T14:29:00.091415755Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-06-08T14:29:00.091419613Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-06-08T14:29:00.091423055Z \____|__  /_____ \____/ |__|    \___  >
+2026-06-08T14:29:00.091426788Z         \/      \/                  \/ 
+2026-06-08T14:29:00.091430170Z A P P   S E R V I C E   O N   L I N U X
+2026-06-08T14:29:00.091433681Z 
+2026-06-08T14:29:00.091436816Z Documentation    : http://aka.ms/webapp-linux
+2026-06-08T14:29:00.091440092Z NodeJS quickstart: https://aka.ms/node-qs
+2026-06-08T14:29:00.091443422Z NodeJS Version   : v22.22.2
+2026-06-08T14:29:00.091446729Z Instance Name    : lw1sdlwk00012A
+2026-06-08T14:29:00.091450011Z Instance Id      : 6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953
+2026-06-08T14:29:00.091453366Z 
+2026-06-08T14:29:00.091456467Z Note: Any data outside '/home' is not persisted
+2026-06-08T14:29:06.448482604Z Starting OpenBSD Secure Shell server: sshd.
+2026-06-08T14:29:06.487557250Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-06-08T14:29:06.770510349Z Updating certificates in /etc/ssl/certs...
+2026-06-08T14:29:32.630296926Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-06-08T14:29:32.632381241Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-06-08T14:29:33.061176125Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-06-08T14:29:33.124400893Z 4 added, 0 removed; done.
+2026-06-08T14:29:33.133649817Z Running hooks in /etc/ca-certificates/update.d...
+2026-06-08T14:29:33.160687467Z done.
+2026-06-08T14:29:33.252244010Z CA certificates copied and updated successfully.
+2026-06-08T14:29:33.490029473Z Starting periodic command scheduler: cron.
+2026-06-08T14:29:33.818264086Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-06-08T14:29:33.818345596Z Could not find operation ID in manifest. Generating an operation id...
+2026-06-08T14:29:33.834379056Z Build Operation ID: 77e35e07-569f-499f-bcb8-b8890f18fa69
+2026-06-08T14:29:34.831321584Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-06-08T14:29:34.932406280Z Writing output script to '/opt/startup/startup.sh'
+2026-06-08T14:29:35.051541728Z Running #!/bin/sh
+2026-06-08T14:29:35.051569522Z 
+2026-06-08T14:29:35.051574855Z # Enter the source directory to make sure the script runs where the user expects
+2026-06-08T14:29:35.051579512Z cd "/home/site/wwwroot"
+2026-06-08T14:29:35.051584106Z 
+2026-06-08T14:29:35.051600289Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-06-08T14:29:35.051604389Z if [ -z "$PORT" ]; then
+2026-06-08T14:29:35.051607766Z 		export PORT=8080
+2026-06-08T14:29:35.051611591Z fi
+2026-06-08T14:29:35.051614766Z 
+2026-06-08T14:29:35.051617874Z npm start
+2026-06-08T14:29:38.262808848Z npm info using npm@10.9.2
+2026-06-08T14:29:38.262844791Z npm info using node@v22.22.2
+2026-06-08T14:29:41.746479890Z 
+2026-06-08T14:29:41.746511324Z > cloudtask@1.0.0 start
+2026-06-08T14:29:41.746516130Z > node server.js
+2026-06-08T14:29:41.746519652Z 
+2026-06-08T14:29:42.635109999Z node:internal/modules/cjs/loader:1386
+2026-06-08T14:29:42.635152615Z   throw err;
+2026-06-08T14:29:42.635158070Z   ^
+2026-06-08T14:29:42.635162028Z 
+2026-06-08T14:29:42.635165672Z Error: Cannot find module 'express'
+2026-06-08T14:29:42.635169478Z Require stack:
+2026-06-08T14:29:42.635173304Z - /home/site/wwwroot/server.js
+2026-06-08T14:29:42.635177738Z     at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+2026-06-08T14:29:42.635181499Z     at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+2026-06-08T14:29:42.635185060Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+2026-06-08T14:29:42.635189087Z     at Function._load (node:internal/modules/cjs/loader:1192:37)
+2026-06-08T14:29:42.635192727Z     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-06-08T14:29:42.635196297Z     at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+2026-06-08T14:29:42.635199868Z     at Module.require (node:internal/modules/cjs/loader:1463:12)
+2026-06-08T14:29:42.635203474Z     at require (node:internal/modules/helpers:147:16)
+2026-06-08T14:29:42.635206985Z     at Object.<anonymous> (/home/site/wwwroot/server.js:1:17)
+2026-06-08T14:29:42.635211091Z     at Module._compile (node:internal/modules/cjs/loader:1705:14) {
+2026-06-08T14:29:42.635214687Z   code: 'MODULE_NOT_FOUND',
+2026-06-08T14:29:42.635218251Z   requireStack: [ '/home/site/wwwroot/server.js' ]
+2026-06-08T14:29:42.635221918Z }
+2026-06-08T14:29:42.635225366Z 
+2026-06-08T14:29:42.635228773Z Node.js v22.22.2
+2026-06-08T14:29:42.824555852Z npm http fetch GET 200 https://registry.npmjs.org/npm 1015ms
+2026-06-08T14:29:42.837167019Z npm notice
+2026-06-08T14:29:42.837190976Z npm notice New major version of npm available! 10.9.2 -> 11.16.0
+2026-06-08T14:29:42.837195891Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0
+2026-06-08T14:29:42.837199444Z npm notice To update run: npm install -g npm@11.16.0
+2026-06-08T14:29:42.837335435Z npm notice
+
+2026-06-08T14:31:32.553352500Z    _____                               
+2026-06-08T14:31:32.553401258Z   /  _  \ __________ _________   ____  
+2026-06-08T14:31:32.553406264Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-06-08T14:31:32.553410179Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-06-08T14:31:32.553413648Z \____|__  /_____ \____/ |__|    \___  >
+2026-06-08T14:31:32.553417775Z         \/      \/                  \/ 
+2026-06-08T14:31:32.553421205Z A P P   S E R V I C E   O N   L I N U X
+2026-06-08T14:31:32.553424808Z 
+2026-06-08T14:31:32.553427945Z Documentation    : http://aka.ms/webapp-linux
+2026-06-08T14:31:32.553431175Z NodeJS quickstart: https://aka.ms/node-qs
+2026-06-08T14:31:32.553434389Z NodeJS Version   : v22.22.2
+2026-06-08T14:31:32.553437699Z Instance Name    : lw1sdlwk00012A
+2026-06-08T14:31:32.553440931Z Instance Id      : 6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953
+2026-06-08T14:31:32.553444258Z 
+2026-06-08T14:31:32.553447323Z Note: Any data outside '/home' is not persisted
+2026-06-08T14:31:36.408153439Z Starting OpenBSD Secure Shell server: sshd.
+2026-06-08T14:31:36.473265622Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-06-08T14:31:36.669014862Z Updating certificates in /etc/ssl/certs...
+2026-06-08T14:32:14.590579882Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-06-08T14:32:14.590637043Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-06-08T14:32:15.627360804Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-06-08T14:32:15.841946716Z 4 added, 0 removed; done.
+2026-06-08T14:32:15.842095120Z Running hooks in /etc/ca-certificates/update.d...
+2026-06-08T14:32:15.868696674Z done.
+2026-06-08T14:32:16.000261604Z CA certificates copied and updated successfully.
+2026-06-08T14:32:16.920967860Z Starting periodic command scheduler: cron.
+2026-06-08T14:32:17.788199537Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-06-08T14:32:17.788228410Z Could not find operation ID in manifest. Generating an operation id...
+2026-06-08T14:32:17.796375226Z Build Operation ID: f0c715c8-f90c-4a31-89cb-58a5c41ecbcd
+2026-06-08T14:32:19.641169818Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-06-08T14:32:19.723372431Z Writing output script to '/opt/startup/startup.sh'
+2026-06-08T14:32:19.986011761Z Running #!/bin/sh
+2026-06-08T14:32:19.986046594Z 
+2026-06-08T14:32:19.986052194Z # Enter the source directory to make sure the script runs where the user expects
+2026-06-08T14:32:19.986057414Z cd "/home/site/wwwroot"
+2026-06-08T14:32:19.986061930Z 
+2026-06-08T14:32:19.986089550Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-06-08T14:32:19.986093699Z if [ -z "$PORT" ]; then
+2026-06-08T14:32:19.986097077Z 		export PORT=8080
+2026-06-08T14:32:19.986100687Z fi
+2026-06-08T14:32:19.986103977Z 
+2026-06-08T14:32:19.986107193Z npm start
+2026-06-08T14:32:26.042607096Z npm info using npm@10.9.2
+2026-06-08T14:32:26.042652934Z npm info using node@v22.22.2
+2026-06-08T14:32:39.136044152Z 
+2026-06-08T14:32:39.167181715Z > cloudtask@1.0.0 start
+2026-06-08T14:32:39.167208641Z > node server.js
+2026-06-08T14:32:39.167214384Z 
+2026-06-08T14:32:40.594029284Z node:internal/modules/cjs/loader:1386
+2026-06-08T14:32:40.594079264Z   throw err;
+2026-06-08T14:32:40.594093923Z   ^
+2026-06-08T14:32:40.594100125Z 
+2026-06-08T14:32:40.594105893Z Error: Cannot find module 'express'
+2026-06-08T14:32:40.594111380Z Require stack:
+2026-06-08T14:32:40.594117196Z - /home/site/wwwroot/server.js
+2026-06-08T14:32:40.594122786Z     at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+2026-06-08T14:32:40.594129105Z     at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+2026-06-08T14:32:40.594134719Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+2026-06-08T14:32:40.594140432Z     at Function._load (node:internal/modules/cjs/loader:1192:37)
+2026-06-08T14:32:40.594145989Z     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-06-08T14:32:40.594151717Z     at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+2026-06-08T14:32:40.594157207Z     at Module.require (node:internal/modules/cjs/loader:1463:12)
+2026-06-08T14:32:40.594162903Z     at require (node:internal/modules/helpers:147:16)
+2026-06-08T14:32:40.594168335Z     at Object.<anonymous> (/home/site/wwwroot/server.js:1:17)
+2026-06-08T14:32:40.594174687Z     at Module._compile (node:internal/modules/cjs/loader:1705:14) {
+2026-06-08T14:32:40.594180227Z   code: 'MODULE_NOT_FOUND',
+2026-06-08T14:32:40.594185836Z   requireStack: [ '/home/site/wwwroot/server.js' ]
+2026-06-08T14:32:40.594191441Z }
+2026-06-08T14:32:40.594196987Z 
+2026-06-08T14:32:40.594202276Z Node.js v22.22.2
+2026-06-08T14:32:40.659186188Z npm http fetch GET 200 https://registry.npmjs.org/npm 1458ms
+2026-06-08T14:32:40.701828945Z npm notice
+2026-06-08T14:32:40.701861933Z npm notice New major version of npm available! 10.9.2 -> 11.16.0
+2026-06-08T14:32:40.701868375Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0
+2026-06-08T14:32:40.701873393Z npm notice To update run: npm install -g npm@11.16.0
+2026-06-08T14:32:40.701893878Z npm notice
+
+2026-06-08T14:33:18.330544989Z    _____                               
+2026-06-08T14:33:18.330599332Z   /  _  \ __________ _________   ____  
+2026-06-08T14:33:18.330607496Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-06-08T14:33:18.330611275Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-06-08T14:33:18.330656482Z \____|__  /_____ \____/ |__|    \___  >
+2026-06-08T14:33:18.330677918Z         \/      \/                  \/ 
+2026-06-08T14:33:18.330681826Z A P P   S E R V I C E   O N   L I N U X
+2026-06-08T14:33:18.330685450Z 
+2026-06-08T14:33:18.330688728Z Documentation    : http://aka.ms/webapp-linux
+2026-06-08T14:33:18.330692005Z NodeJS quickstart: https://aka.ms/node-qs
+2026-06-08T14:33:18.330695294Z NodeJS Version   : v22.22.2
+2026-06-08T14:33:18.330698507Z Instance Name    : lw1sdlwk00012A
+2026-06-08T14:33:18.330701829Z Instance Id      : 6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953
+2026-06-08T14:33:18.330705182Z 
+2026-06-08T14:33:18.330708321Z Note: Any data outside '/home' is not persisted
+2026-06-08T14:33:32.347135004Z Starting OpenBSD Secure Shell server: sshd.
+2026-06-08T14:33:32.481236205Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-06-08T14:33:32.549739724Z Updating certificates in /etc/ssl/certs...
+2026-06-08T14:34:05.022850179Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-06-08T14:34:05.043799802Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-06-08T14:34:06.257705835Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-06-08T14:34:06.491866733Z 4 added, 0 removed; done.
+2026-06-08T14:34:06.491898189Z Running hooks in /etc/ca-certificates/update.d...
+2026-06-08T14:34:06.644596560Z done.
+2026-06-08T14:34:06.717502272Z CA certificates copied and updated successfully.
+2026-06-08T14:34:07.773577501Z Starting periodic command scheduler: cron.
+2026-06-08T14:34:08.647808263Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-06-08T14:34:08.660048293Z Could not find operation ID in manifest. Generating an operation id...
+2026-06-08T14:34:08.660369919Z Build Operation ID: 2f886e63-5a45-4e26-b52a-4dfc76c460f4
+2026-06-08T14:34:09.937381290Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-06-08T14:34:09.968510723Z Writing output script to '/opt/startup/startup.sh'
+2026-06-08T14:34:10.091496549Z Running #!/bin/sh
+2026-06-08T14:34:10.091527693Z 
+2026-06-08T14:34:10.091533168Z # Enter the source directory to make sure the script runs where the user expects
+2026-06-08T14:34:10.091538135Z cd "/home/site/wwwroot"
+2026-06-08T14:34:10.091543077Z 
+2026-06-08T14:34:10.091570992Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-06-08T14:34:10.091575124Z if [ -z "$PORT" ]; then
+2026-06-08T14:34:10.091578627Z 		export PORT=8080
+2026-06-08T14:34:10.091582447Z fi
+2026-06-08T14:34:10.091585606Z 
+2026-06-08T14:34:10.093483444Z npm start
+2026-06-08T14:34:13.447488225Z npm info using npm@10.9.2
+2026-06-08T14:34:13.447536532Z npm info using node@v22.22.2
+2026-06-08T14:34:18.543224733Z 
+2026-06-08T14:34:18.543399586Z > cloudtask@1.0.0 start
+2026-06-08T14:34:18.544027257Z > node server.js
+2026-06-08T14:34:18.544041980Z 
+2026-06-08T14:34:18.854923313Z node:internal/modules/cjs/loader:1386
+2026-06-08T14:34:18.854960809Z   throw err;
+2026-06-08T14:34:18.854966590Z   ^
+2026-06-08T14:34:18.854971432Z 
+2026-06-08T14:34:18.854976237Z Error: Cannot find module 'express'
+2026-06-08T14:34:18.854981639Z Require stack:
+2026-06-08T14:34:18.854986746Z - /home/site/wwwroot/server.js
+2026-06-08T14:34:18.854991843Z     at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+2026-06-08T14:34:18.854996623Z     at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+2026-06-08T14:34:18.855001254Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+2026-06-08T14:34:18.855006183Z     at Function._load (node:internal/modules/cjs/loader:1192:37)
+2026-06-08T14:34:18.855022729Z     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-06-08T14:34:18.855027456Z     at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+2026-06-08T14:34:18.855032136Z     at Module.require (node:internal/modules/cjs/loader:1463:12)
+2026-06-08T14:34:18.855036848Z     at require (node:internal/modules/helpers:147:16)
+2026-06-08T14:34:18.855041484Z     at Object.<anonymous> (/home/site/wwwroot/server.js:1:17)
+2026-06-08T14:34:18.855046572Z     at Module._compile (node:internal/modules/cjs/loader:1705:14) {
+2026-06-08T14:34:18.855057899Z   code: 'MODULE_NOT_FOUND',
+2026-06-08T14:34:18.855062768Z   requireStack: [ '/home/site/wwwroot/server.js' ]
+2026-06-08T14:34:18.855067504Z }
+2026-06-08T14:34:18.855071985Z 
+2026-06-08T14:34:18.855076785Z Node.js v22.22.2
+2026-06-08T14:34:19.088140892Z npm http fetch GET 200 https://registry.npmjs.org/npm 712ms
+2026-06-08T14:34:19.206816735Z npm notice
+2026-06-08T14:34:19.206849615Z npm notice New major version of npm available! 10.9.2 -> 11.16.0
+2026-06-08T14:34:19.206855708Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0
+2026-06-08T14:34:19.206860620Z npm notice To update run: npm install -g npm@11.16.0
+2026-06-08T14:34:19.206897499Z npm notice
+
+2026-06-08T14:34:46.304147344Z    _____                               
+2026-06-08T14:34:46.304244764Z   /  _  \ __________ _________   ____  
+2026-06-08T14:34:46.304251556Z  /  /_\  \\___   /  |  \_  __ \_/ __ \ 
+2026-06-08T14:34:46.304255491Z /    |    \/    /|  |  /|  | \/\  ___/ 
+2026-06-08T14:34:46.304258926Z \____|__  /_____ \____/ |__|    \___  >
+2026-06-08T14:34:46.304262562Z         \/      \/                  \/ 
+2026-06-08T14:34:46.304265953Z A P P   S E R V I C E   O N   L I N U X
+2026-06-08T14:34:46.304269337Z 
+2026-06-08T14:34:46.304272655Z Documentation    : http://aka.ms/webapp-linux
+2026-06-08T14:34:46.304275949Z NodeJS quickstart: https://aka.ms/node-qs
+2026-06-08T14:34:46.304279179Z NodeJS Version   : v22.22.2
+2026-06-08T14:34:46.304310183Z Instance Name    : lw1sdlwk00012A
+2026-06-08T14:34:46.304313409Z Instance Id      : 6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953
+2026-06-08T14:34:46.304316753Z 
+2026-06-08T14:34:46.304319834Z Note: Any data outside '/home' is not persisted
+2026-06-08T14:34:54.112299594Z Starting OpenBSD Secure Shell server: sshd.
+2026-06-08T14:34:54.143500367Z WEBSITES_INCLUDE_CLOUD_CERTS is not set to true.
+2026-06-08T14:34:54.253469210Z Updating certificates in /etc/ssl/certs...
+2026-06-08T14:35:22.963384240Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_ECC_Root_CA_2022.pem
+2026-06-08T14:35:22.971006656Z rehash: warning: skipping duplicate certificate in azl_SSL.com_TLS_RSA_Root_CA_2022.pem
+2026-06-08T14:35:23.575484888Z rehash: warning: skipping ca-certificates.crt,it does not contain exactly one certificate or CRL
+2026-06-08T14:35:23.660948255Z 4 added, 0 removed; done.
+2026-06-08T14:35:23.670058496Z Running hooks in /etc/ca-certificates/update.d...
+2026-06-08T14:35:23.702866051Z done.
+2026-06-08T14:35:23.745132117Z CA certificates copied and updated successfully.
+2026-06-08T14:35:23.981892681Z Starting periodic command scheduler: cron.
+2026-06-08T14:35:24.370299719Z Could not find build manifest file at '/home/site/wwwroot/oryx-manifest.toml'
+2026-06-08T14:35:24.377523006Z Could not find operation ID in manifest. Generating an operation id...
+2026-06-08T14:35:24.379200452Z Build Operation ID: 592fbd6a-89e9-4e59-8f4e-042566ca44ae
+2026-06-08T14:35:24.963216524Z Environment Variables for Application Insight's IPA Codeless Configuration exists..
+2026-06-08T14:35:24.971649572Z Writing output script to '/opt/startup/startup.sh'
+2026-06-08T14:35:25.027211691Z Running #!/bin/sh
+2026-06-08T14:35:25.027252993Z 
+2026-06-08T14:35:25.027258937Z # Enter the source directory to make sure the script runs where the user expects
+2026-06-08T14:35:25.027263678Z cd "/home/site/wwwroot"
+2026-06-08T14:35:25.027268422Z 
+2026-06-08T14:35:25.027287563Z export NODE_PATH=/usr/local/lib/node_modules:$NODE_PATH
+2026-06-08T14:35:25.027291302Z if [ -z "$PORT" ]; then
+2026-06-08T14:35:25.027294664Z 		export PORT=8080
+2026-06-08T14:35:25.027298248Z fi
+2026-06-08T14:35:25.027301315Z 
+2026-06-08T14:35:25.027304447Z npm start
+2026-06-08T14:35:26.994812778Z npm info using npm@10.9.2
+2026-06-08T14:35:27.004013219Z npm info using node@v22.22.2
+2026-06-08T14:35:30.063806004Z 
+2026-06-08T14:35:30.063912042Z > cloudtask@1.0.0 start
+2026-06-08T14:35:30.063921160Z > node server.js
+2026-06-08T14:35:30.063926428Z 
+2026-06-08T14:35:30.547439798Z node:internal/modules/cjs/loader:1386
+2026-06-08T14:35:30.547478917Z   throw err;
+2026-06-08T14:35:30.547484256Z   ^
+2026-06-08T14:35:30.547488774Z 
+2026-06-08T14:35:30.547493261Z Error: Cannot find module 'express'
+2026-06-08T14:35:30.547497791Z Require stack:
+2026-06-08T14:35:30.547509761Z - /home/site/wwwroot/server.js
+2026-06-08T14:35:30.547514610Z     at Function._resolveFilename (node:internal/modules/cjs/loader:1383:15)
+2026-06-08T14:35:30.547519306Z     at defaultResolveImpl (node:internal/modules/cjs/loader:1025:19)
+2026-06-08T14:35:30.547523741Z     at resolveForCJSWithHooks (node:internal/modules/cjs/loader:1030:22)
+2026-06-08T14:35:30.547528200Z     at Function._load (node:internal/modules/cjs/loader:1192:37)
+2026-06-08T14:35:30.547532746Z     at TracingChannel.traceSync (node:diagnostics_channel:328:14)
+2026-06-08T14:35:30.547537222Z     at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+2026-06-08T14:35:30.547591732Z     at Module.require (node:internal/modules/cjs/loader:1463:12)
+2026-06-08T14:35:30.547597862Z     at require (node:internal/modules/helpers:147:16)
+2026-06-08T14:35:30.547602469Z     at Object.<anonymous> (/home/site/wwwroot/server.js:1:17)
+2026-06-08T14:35:30.547607586Z     at Module._compile (node:internal/modules/cjs/loader:1705:14) {
+2026-06-08T14:35:30.547612128Z   code: 'MODULE_NOT_FOUND',
+2026-06-08T14:35:30.547616513Z   requireStack: [ '/home/site/wwwroot/server.js' ]
+2026-06-08T14:35:30.547621013Z }
+2026-06-08T14:35:30.549164199Z 
+2026-06-08T14:35:30.549180955Z Node.js v22.22.2
+2026-06-08T14:35:30.663829861Z npm http fetch GET 200 https://registry.npmjs.org/npm 742ms
+2026-06-08T14:35:30.674126518Z npm notice
+2026-06-08T14:35:30.674169720Z npm notice New major version of npm available! 10.9.2 -> 11.16.0
+2026-06-08T14:35:30.674177133Z npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.16.0
+2026-06-08T14:35:30.674182106Z npm notice To update run: npm install -g npm@11.16.0
+2026-06-08T14:35:30.674204569Z npm notice
+

@@ -1,0 +1,1014 @@
+2026-06-08T14:21:12.6239546Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:21:22.6645409Z State: Starting, Action: StartingMsiContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:21:48.7842521Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:21:48.7844097Z Container start method called.
+2026-06-08T14:21:48.7844735Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.5:13209/appsvc/node:22-lts_20260504.4.tuxprod for cloudtask-jj., DetailsLevel: INFO
+2026-06-08T14:21:48.7845717Z Establishing network.
+2026-06-08T14:21:48.7943379Z Pulling image: appsvc/node:22-lts_20260504.4.tuxprod.
+2026-06-08T14:21:49.3385817Z Image appsvc/node:22-lts_20260504.4.tuxprod is pulled from registry 10.1.0.5:13209
+2026-06-08T14:21:49.3388004Z Container is starting.
+2026-06-08T14:21:49.3391351Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for cloudtask-jj., DetailsLevel: INFO
+2026-06-08T14:21:49.3393199Z Establishing user namespace if not established already.
+2026-06-08T14:21:49.3394824Z Establishing network if not established already.
+2026-06-08T14:21:49.3396535Z Mounting volumes.
+2026-06-08T14:21:49.3471906Z Nested mountpoint 
+2026-06-08T14:21:49.4219359Z Nested mountpoint volatile/logs
+2026-06-08T14:21:49.4644009Z Nested mountpoint 
+2026-06-08T14:21:49.7462106Z Nested mountpoint 
+2026-06-08T14:21:49.8472137Z Nested mountpoint 
+2026-06-08T14:21:49.9713523Z Nested mountpoint 
+2026-06-08T14:21:50.7065123Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for cloudtask-jj. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-06-08T14:21:50.7122324Z Creating container.
+2026-06-08T14:21:50.7426174Z Creating pipes for streaming container io.
+2026-06-08T14:21:50.7698594Z Creating stdout named pipe at /podr/container/pipe/ee18869ee07f_cloudtask-jj/stdout_074a6e9bb27f4a17b81971ae3a16e64f.
+2026-06-08T14:21:50.7703168Z Successfully created stdout named pipe at: /podr/container/pipe/ee18869ee07f_cloudtask-jj/stdout_074a6e9bb27f4a17b81971ae3a16e64f.
+2026-06-08T14:21:50.7717583Z Opening named pipe /podr/container/pipe/ee18869ee07f_cloudtask-jj/stdout_074a6e9bb27f4a17b81971ae3a16e64f for reading in non-blocking mode.
+2026-06-08T14:21:50.7818836Z Successfully opened named pipe: /podr/container/pipe/ee18869ee07f_cloudtask-jj/stdout_074a6e9bb27f4a17b81971ae3a16e64f.
+2026-06-08T14:21:50.7898934Z Successfully removed non-blocking flag from /podr/container/pipe/ee18869ee07f_cloudtask-jj/stdout_074a6e9bb27f4a17b81971ae3a16e64f.
+2026-06-08T14:21:50.7984023Z Creating stderr named pipe at /podr/container/pipe/ee18869ee07f_cloudtask-jj/stderr_0b8972f6a6024a08aa7ce87bb5f54550.
+2026-06-08T14:21:50.8000984Z Successfully created stderr named pipe at: /podr/container/pipe/ee18869ee07f_cloudtask-jj/stderr_0b8972f6a6024a08aa7ce87bb5f54550.
+2026-06-08T14:21:50.8017757Z Opening named pipe /podr/container/pipe/ee18869ee07f_cloudtask-jj/stderr_0b8972f6a6024a08aa7ce87bb5f54550 for reading in non-blocking mode.
+2026-06-08T14:21:50.8097716Z Successfully opened named pipe: /podr/container/pipe/ee18869ee07f_cloudtask-jj/stderr_0b8972f6a6024a08aa7ce87bb5f54550.
+2026-06-08T14:21:50.8281363Z Successfully removed non-blocking flag from /podr/container/pipe/ee18869ee07f_cloudtask-jj/stderr_0b8972f6a6024a08aa7ce87bb5f54550.
+2026-06-08T14:21:50.8292463Z Creating container with image: appsvc/node:22-lts_20260504.4.tuxprod from registry: 10.1.0.5:13209 and fully qualified image name: 10.1.0.5:13209/appsvc/node:22-lts_20260504.4.tuxprod
+2026-06-08T14:21:52.0895105Z Starting container: ee18869ee07f_cloudtask-jj.
+2026-06-08T14:21:52.1753547Z Starting watchers and probes.
+2026-06-08T14:21:52.1765917Z Starting metrics collection.
+2026-06-08T14:21:52.1767558Z Container is running.
+2026-06-08T14:21:52.1768542Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container cloudtask-jj successfully created and is running., DetailsLevel: INFO
+2026-06-08T14:21:52.3486016Z Container start method finished after 3564 ms.
+2026-06-08T14:21:52.3488272Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container cloudtask-jj successfully created and is running., DetailsLevel: INFO
+2026-06-08T14:21:52.3488531Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-06-08T14:23:03.6664496Z Container has finished running with exit code: 1.
+2026-06-08T14:23:03.6831870Z Container is terminating. Grace period: 5 seconds.
+2026-06-08T14:23:03.7282519Z Stop and delete container. Retry count = 0
+2026-06-08T14:23:03.7413939Z Stopping container: ee18869ee07f_cloudtask-jj.
+2026-06-08T14:23:03.8682049Z Deleting container: ee18869ee07f_cloudtask-jj. Retry count = 0
+2026-06-08T14:23:04.3104746Z Container spec TerminationMessagePolicy  path 
+2026-06-08T14:23:04.3258936Z Container is terminated. Total time elapsed: 633 ms.
+2026-06-08T14:23:04.3266622Z Site container: cloudtask-jj terminated during site startup.
+2026-06-08T14:23:04.3446891Z State: Stopping, Action: CancellingStartup, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:23:04.3983181Z Site startup probe failed after 71.974948 seconds.
+2026-06-08T14:23:04.7174935Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:23:04, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:23:04.7644236Z Failed to start site. Revert by stopping site.
+2026-06-08T14:23:04.7864245Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:23:04, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:23:04.8048784Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:23:04, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:23:05.2885873Z Site container: cloudtask-jj_managedIdentity terminated during site startup.
+2026-06-08T14:23:05.2962501Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:23:04, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:23:05.3054341Z Site: cloudtask-jj stopped.
+2026-06-08T14:25:31.710Z INFO  - Pulling image: mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:25:32.276Z INFO  - stage2 Pulling from appsvc/msitokenservice
+2026-06-08T14:25:32.411Z INFO  - 5e5b36758685 Already exists
+2026-06-08T14:25:32.461Z INFO  - d12740de851f Already exists
+2026-06-08T14:25:32.476Z INFO  - ff86293c9e8b Pulling fs layer
+2026-06-08T14:25:32.493Z INFO  - 4f4fb700ef54 Pulling fs layer
+2026-06-08T14:25:32.501Z INFO  - 2cf9343f1fe1 Pulling fs layer
+2026-06-08T14:25:32.502Z INFO  - 61762e38b07d Pulling fs layer
+2026-06-08T14:25:32.979Z INFO  - 4f4fb700ef54 Downloading 32B / 32B
+2026-06-08T14:25:32.981Z INFO  - 4f4fb700ef54 Verifying Checksum
+2026-06-08T14:25:32.991Z INFO  - 4f4fb700ef54 Download complete
+2026-06-08T14:25:33.003Z INFO  - 2cf9343f1fe1 Downloading 462KB / 21MB
+2026-06-08T14:25:33.083Z INFO  - ff86293c9e8b Downloading 158KB / 6MB
+2026-06-08T14:25:33.138Z INFO  - 2cf9343f1fe1 Downloading 910KB / 21MB
+2026-06-08T14:25:33.242Z INFO  - 61762e38b07d Downloading 478KB / 21MB
+2026-06-08T14:25:33.348Z INFO  - ff86293c9e8b Downloading 558KB / 6MB
+2026-06-08T14:25:33.487Z INFO  - 61762e38b07d Downloading 1MB / 21MB
+2026-06-08T14:25:33.530Z INFO  - ff86293c9e8b Downloading 1MB / 6MB
+2026-06-08T14:25:33.674Z INFO  - ff86293c9e8b Downloading 1MB / 6MB
+2026-06-08T14:25:33.709Z INFO  - 2cf9343f1fe1 Downloading 2MB / 21MB
+2026-06-08T14:25:33.815Z INFO  - 61762e38b07d Downloading 2MB / 21MB
+2026-06-08T14:25:33.879Z INFO  - ff86293c9e8b Downloading 2MB / 6MB
+2026-06-08T14:25:34.032Z INFO  - ff86293c9e8b Downloading 2MB / 6MB
+2026-06-08T14:25:34.172Z INFO  - ff86293c9e8b Downloading 3MB / 6MB
+2026-06-08T14:25:34.173Z INFO  - 61762e38b07d Downloading 3MB / 21MB
+2026-06-08T14:25:34.246Z INFO  - 61762e38b07d Downloading 4MB / 21MB
+2026-06-08T14:25:34.332Z INFO  - 2cf9343f1fe1 Downloading 4MB / 21MB
+2026-06-08T14:25:34.388Z INFO  - 61762e38b07d Downloading 4MB / 21MB
+2026-06-08T14:25:34.437Z INFO  - 2cf9343f1fe1 Downloading 5MB / 21MB
+2026-06-08T14:25:34.437Z INFO  - ff86293c9e8b Downloading 4MB / 6MB
+2026-06-08T14:25:34.516Z INFO  - 2cf9343f1fe1 Downloading 5MB / 21MB
+2026-06-08T14:25:34.552Z INFO  - 61762e38b07d Downloading 5MB / 21MB
+2026-06-08T14:25:34.720Z INFO  - 2cf9343f1fe1 Downloading 6MB / 21MB
+2026-06-08T14:25:34.756Z INFO  - ff86293c9e8b Downloading 5MB / 6MB
+2026-06-08T14:25:34.866Z INFO  - 61762e38b07d Downloading 6MB / 21MB
+2026-06-08T14:25:34.877Z INFO  - 2cf9343f1fe1 Downloading 7MB / 21MB
+2026-06-08T14:25:34.950Z INFO  - 61762e38b07d Downloading 7MB / 21MB
+2026-06-08T14:25:34.971Z INFO  - ff86293c9e8b Verifying Checksum
+2026-06-08T14:25:34.980Z INFO  - ff86293c9e8b Download complete
+2026-06-08T14:25:35.222Z INFO  - 2cf9343f1fe1 Downloading 8MB / 21MB
+2026-06-08T14:25:35.510Z INFO  - 61762e38b07d Downloading 8MB / 21MB
+2026-06-08T14:25:35.598Z INFO  - 2cf9343f1fe1 Downloading 9MB / 21MB
+2026-06-08T14:25:35.811Z INFO  - ff86293c9e8b Extracting 192KB / 6MB
+2026-06-08T14:25:35.825Z INFO  - 2cf9343f1fe1 Downloading 10MB / 21MB
+2026-06-08T14:25:36.079Z INFO  - 61762e38b07d Downloading 11MB / 21MB
+2026-06-08T14:25:36.344Z INFO  - ff86293c9e8b Extracting 576KB / 6MB
+2026-06-08T14:25:36.484Z INFO  - 2cf9343f1fe1 Downloading 12MB / 21MB
+2026-06-08T14:25:36.527Z INFO  - ff86293c9e8b Extracting 1MB / 6MB
+2026-06-08T14:25:36.535Z INFO  - 61762e38b07d Downloading 14MB / 21MB
+2026-06-08T14:25:36.607Z INFO  - 2cf9343f1fe1 Downloading 13MB / 21MB
+2026-06-08T14:25:36.621Z INFO  - 61762e38b07d Downloading 15MB / 21MB
+2026-06-08T14:25:36.637Z INFO  - ff86293c9e8b Extracting 1MB / 6MB
+2026-06-08T14:25:36.875Z INFO  - ff86293c9e8b Extracting 2MB / 6MB
+2026-06-08T14:25:36.978Z INFO  - ff86293c9e8b Extracting 3MB / 6MB
+2026-06-08T14:25:37.177Z INFO  - 2cf9343f1fe1 Downloading 16MB / 21MB
+2026-06-08T14:25:37.278Z INFO  - 61762e38b07d Downloading 20MB / 21MB
+2026-06-08T14:25:37.301Z INFO  - 2cf9343f1fe1 Downloading 16MB / 21MB
+2026-06-08T14:25:37.411Z INFO  - 61762e38b07d Downloading 21MB / 21MB
+2026-06-08T14:25:37.446Z INFO  - 61762e38b07d Verifying Checksum
+2026-06-08T14:25:37.452Z INFO  - 61762e38b07d Download complete
+2026-06-08T14:25:37.656Z INFO  - 2cf9343f1fe1 Downloading 21MB / 21MB
+2026-06-08T14:25:37.663Z INFO  - 2cf9343f1fe1 Verifying Checksum
+2026-06-08T14:25:37.663Z INFO  - 2cf9343f1fe1 Download complete
+2026-06-08T14:25:37.675Z INFO  - ff86293c9e8b Extracting 4MB / 6MB
+2026-06-08T14:25:37.779Z INFO  - ff86293c9e8b Extracting 4MB / 6MB
+2026-06-08T14:25:38.106Z INFO  - ff86293c9e8b Extracting 6MB / 6MB
+2026-06-08T14:25:38.211Z INFO  - ff86293c9e8b Extracting 6MB / 6MB
+2026-06-08T14:25:38.374Z INFO  - ff86293c9e8b Pull complete
+2026-06-08T14:25:38.392Z INFO  - 4f4fb700ef54 Extracting 32B / 32B
+2026-06-08T14:25:38.454Z INFO  - 4f4fb700ef54 Extracting 32B / 32B
+2026-06-08T14:25:38.630Z INFO  - 4f4fb700ef54 Pull complete
+2026-06-08T14:25:39.061Z INFO  - 2cf9343f1fe1 Extracting 1MB / 21MB
+2026-06-08T14:25:39.284Z INFO  - 2cf9343f1fe1 Extracting 2MB / 21MB
+2026-06-08T14:25:39.882Z INFO  - 2cf9343f1fe1 Extracting 4MB / 21MB
+2026-06-08T14:25:40.143Z INFO  - 2cf9343f1fe1 Extracting 5MB / 21MB
+2026-06-08T14:25:40.782Z INFO  - 2cf9343f1fe1 Extracting 7MB / 21MB
+2026-06-08T14:25:41.574Z INFO  - 2cf9343f1fe1 Extracting 9MB / 21MB
+2026-06-08T14:25:41.834Z INFO  - 2cf9343f1fe1 Extracting 10MB / 21MB
+2026-06-08T14:25:41.983Z INFO  - 2cf9343f1fe1 Extracting 10MB / 21MB
+2026-06-08T14:25:42.382Z INFO  - 2cf9343f1fe1 Extracting 12MB / 21MB
+2026-06-08T14:25:42.622Z INFO  - 2cf9343f1fe1 Extracting 14MB / 21MB
+2026-06-08T14:25:42.878Z INFO  - 2cf9343f1fe1 Extracting 14MB / 21MB
+2026-06-08T14:25:43.468Z INFO  - 2cf9343f1fe1 Extracting 16MB / 21MB
+2026-06-08T14:25:43.702Z INFO  - 2cf9343f1fe1 Extracting 17MB / 21MB
+2026-06-08T14:25:43.806Z INFO  - 2cf9343f1fe1 Extracting 17MB / 21MB
+2026-06-08T14:25:44.067Z INFO  - 2cf9343f1fe1 Extracting 18MB / 21MB
+2026-06-08T14:25:44.644Z INFO  - 2cf9343f1fe1 Extracting 20MB / 21MB
+2026-06-08T14:25:45.158Z INFO  - 2cf9343f1fe1 Extracting 21MB / 21MB
+2026-06-08T14:25:45.254Z INFO  - 2cf9343f1fe1 Extracting 21MB / 21MB
+2026-06-08T14:25:45.869Z INFO  - 2cf9343f1fe1 Extracting 21MB / 21MB
+2026-06-08T14:25:46.033Z INFO  - 2cf9343f1fe1 Pull complete
+2026-06-08T14:25:46.331Z INFO  - 61762e38b07d Extracting 1MB / 21MB
+2026-06-08T14:25:46.485Z INFO  - 61762e38b07d Extracting 1MB / 21MB
+2026-06-08T14:25:46.583Z INFO  - 61762e38b07d Extracting 2MB / 21MB
+2026-06-08T14:25:46.818Z INFO  - 61762e38b07d Extracting 4MB / 21MB
+2026-06-08T14:25:47.184Z INFO  - 61762e38b07d Extracting 5MB / 21MB
+2026-06-08T14:25:47.291Z INFO  - 61762e38b07d Extracting 6MB / 21MB
+2026-06-08T14:25:48.017Z INFO  - 61762e38b07d Extracting 10MB / 21MB
+2026-06-08T14:25:48.126Z INFO  - 61762e38b07d Extracting 11MB / 21MB
+2026-06-08T14:25:48.266Z INFO  - 61762e38b07d Extracting 11MB / 21MB
+2026-06-08T14:25:48.389Z INFO  - 61762e38b07d Extracting 12MB / 21MB
+2026-06-08T14:25:49.083Z INFO  - 61762e38b07d Extracting 14MB / 21MB
+2026-06-08T14:25:50.028Z INFO  - 61762e38b07d Extracting 15MB / 21MB
+2026-06-08T14:25:50.028Z INFO  - 61762e38b07d Extracting 16MB / 21MB
+2026-06-08T14:25:50.028Z INFO  - 61762e38b07d Extracting 18MB / 21MB
+2026-06-08T14:25:50.028Z INFO  - 61762e38b07d Extracting 18MB / 21MB
+2026-06-08T14:25:50.152Z INFO  - 61762e38b07d Extracting 19MB / 21MB
+2026-06-08T14:25:51.110Z INFO  - 61762e38b07d Extracting 21MB / 21MB
+2026-06-08T14:25:51.244Z INFO  - 61762e38b07d Pull complete
+2026-06-08T14:25:51.825Z INFO  -  Digest: sha256:87e292c11a9f1b68dcbfe9785ceca58e44e366f163f7fbf2ad2fb1e6c13fde18
+2026-06-08T14:25:51.864Z INFO  -  Status: Downloaded newer image for mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:25:51.946Z INFO  - Pull Image successful, Time taken: 20 Seconds
+2026-06-08T14:25:56.728Z INFO  - Starting container for site
+2026-06-08T14:25:56.740Z INFO  - docker run -d --expose=8081 --name cloudtask-jj_0_ab34d254_msiProxy -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 mcr.microsoft.com/appsvc/msitokenservice:stage2 
+2026-06-08T14:25:56.741Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:26:26.049Z INFO  - 22-lts_20260504.4.tuxprod Pulling from appsvc/node
+2026-06-08T14:26:26.052Z INFO  - 708274aafe49 Pulling fs layer
+2026-06-08T14:26:26.059Z INFO  - 4661ae366699 Pulling fs layer
+2026-06-08T14:26:26.060Z INFO  - 31eeacecc395 Pulling fs layer
+2026-06-08T14:26:26.060Z INFO  - 43f014fdae40 Pulling fs layer
+2026-06-08T14:26:26.060Z INFO  - 29784dae2c21 Pulling fs layer
+2026-06-08T14:26:26.063Z INFO  - 6dd9cbca578d Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - 11014ab7230b Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - 26a1b3a42cc0 Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - e697004245fc Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - 79f13eaf9876 Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - c345173e0856 Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - f919af1bf8ea Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - bbe2eaedfc8e Pulling fs layer
+2026-06-08T14:26:26.075Z INFO  - 527a6bde68d8 Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - 133ca4d3a0b2 Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - e26c5a3ec973 Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - ed7ece8f6dfa Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - 4ced828bbb45 Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - 4f4fb700ef54 Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - 6d2915de9c4e Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - ed37f37730ed Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - 907f1eeb55fc Pulling fs layer
+2026-06-08T14:26:26.076Z INFO  - 5231cfa7d7b9 Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - 1567f1829806 Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - 76725de00197 Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - fd6dd4c8d678 Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - ba0680bad4c6 Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - d99e5bb954f8 Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - 83466d2000ee Pulling fs layer
+2026-06-08T14:26:26.085Z INFO  - 38e7a8eef264 Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - 46bd706e5768 Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - 5970507ff8db Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - 768bc9ec69ed Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - 68d635433be4 Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - 79a3f2772577 Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - d302dc955f28 Pulling fs layer
+2026-06-08T14:26:26.119Z INFO  - 0ba523716d9d Pulling fs layer
+2026-06-08T14:26:26.120Z INFO  - e7f0f2eee336 Pulling fs layer
+2026-06-08T14:26:26.120Z INFO  - f5286372dde5 Pulling fs layer
+2026-06-08T14:26:26.120Z INFO  - 0c1b62ff2d17 Pulling fs layer
+2026-06-08T14:26:26.141Z INFO  - ed37f37730ed Waiting
+2026-06-08T14:26:26.153Z INFO  - 907f1eeb55fc Waiting
+2026-06-08T14:26:26.171Z INFO  - 5231cfa7d7b9 Waiting
+2026-06-08T14:26:26.171Z INFO  - 1567f1829806 Waiting
+2026-06-08T14:26:26.172Z INFO  - 76725de00197 Waiting
+2026-06-08T14:26:26.172Z INFO  - fd6dd4c8d678 Waiting
+2026-06-08T14:26:26.189Z INFO  - ba0680bad4c6 Waiting
+2026-06-08T14:26:26.189Z INFO  - d99e5bb954f8 Waiting
+2026-06-08T14:26:26.203Z INFO  - 83466d2000ee Waiting
+2026-06-08T14:26:26.203Z INFO  - 38e7a8eef264 Waiting
+2026-06-08T14:26:26.208Z INFO  - 46bd706e5768 Waiting
+2026-06-08T14:26:26.208Z INFO  - 5970507ff8db Waiting
+2026-06-08T14:26:26.249Z INFO  - 768bc9ec69ed Waiting
+2026-06-08T14:26:26.249Z INFO  - 68d635433be4 Waiting
+2026-06-08T14:26:26.249Z INFO  - 79a3f2772577 Waiting
+2026-06-08T14:26:26.250Z INFO  - d302dc955f28 Waiting
+2026-06-08T14:26:26.250Z INFO  - 0ba523716d9d Waiting
+2026-06-08T14:26:26.250Z INFO  - e7f0f2eee336 Waiting
+2026-06-08T14:26:26.250Z INFO  - f5286372dde5 Waiting
+2026-06-08T14:26:26.250Z INFO  - 0c1b62ff2d17 Waiting
+2026-06-08T14:26:26.250Z INFO  - 29784dae2c21 Downloading 131B / 131B
+2026-06-08T14:26:26.250Z INFO  - e697004245fc Downloading 186B / 186B
+2026-06-08T14:26:26.250Z INFO  - 43f014fdae40 Downloading 388B / 388B
+2026-06-08T14:26:26.250Z INFO  - 133ca4d3a0b2 Downloading 10KB / 10KB
+2026-06-08T14:26:26.250Z INFO  - 29784dae2c21 Verifying Checksum
+2026-06-08T14:26:26.250Z INFO  - 29784dae2c21 Download complete
+2026-06-08T14:26:26.250Z INFO  - e697004245fc Verifying Checksum
+2026-06-08T14:26:26.250Z INFO  - 43f014fdae40 Verifying Checksum
+2026-06-08T14:26:26.251Z INFO  - 43f014fdae40 Download complete
+2026-06-08T14:26:26.251Z INFO  - 133ca4d3a0b2 Verifying Checksum
+2026-06-08T14:26:26.251Z INFO  - 133ca4d3a0b2 Download complete
+2026-06-08T14:26:26.251Z INFO  - e697004245fc Download complete
+2026-06-08T14:26:26.251Z INFO  - 79f13eaf9876 Downloading 35KB / 1MB
+2026-06-08T14:26:26.251Z INFO  - e26c5a3ec973 Downloading 35KB / 1MB
+2026-06-08T14:26:26.251Z INFO  - ed7ece8f6dfa Downloading 35KB / 1MB
+2026-06-08T14:26:26.294Z INFO  - f919af1bf8ea Downloading 3KB / 12KB
+2026-06-08T14:26:26.314Z INFO  - 4ced828bbb45 Downloading 3KB / 3KB
+2026-06-08T14:26:26.345Z INFO  - 11014ab7230b Downloading 2KB / 2KB
+2026-06-08T14:26:26.361Z INFO  - 4f4fb700ef54 Downloading 32B / 32B
+2026-06-08T14:26:26.362Z INFO  - 6dd9cbca578d Downloading 35KB / 213KB
+2026-06-08T14:26:26.365Z INFO  - bbe2eaedfc8e Downloading 16KB / 16KB
+2026-06-08T14:26:26.399Z INFO  - ed7ece8f6dfa Downloading 99KB / 1MB
+2026-06-08T14:26:26.441Z INFO  - f919af1bf8ea Downloading 12KB / 12KB
+2026-06-08T14:26:26.463Z INFO  - 4ced828bbb45 Verifying Checksum
+2026-06-08T14:26:26.463Z INFO  - 4ced828bbb45 Download complete
+2026-06-08T14:26:26.463Z INFO  - 11014ab7230b Verifying Checksum
+2026-06-08T14:26:26.463Z INFO  - 11014ab7230b Download complete
+2026-06-08T14:26:26.463Z INFO  - 4f4fb700ef54 Verifying Checksum
+2026-06-08T14:26:26.463Z INFO  - 4f4fb700ef54 Download complete
+2026-06-08T14:26:26.463Z INFO  - f919af1bf8ea Verifying Checksum
+2026-06-08T14:26:26.464Z INFO  - f919af1bf8ea Download complete
+2026-06-08T14:26:26.485Z INFO  - 6dd9cbca578d Downloading 99KB / 213KB
+2026-06-08T14:26:26.558Z INFO  - e26c5a3ec973 Downloading 99KB / 1MB
+2026-06-08T14:26:26.568Z INFO  - 26a1b3a42cc0 Downloading 147KB / 347KB
+2026-06-08T14:26:26.581Z INFO  - bbe2eaedfc8e Verifying Checksum
+2026-06-08T14:26:26.583Z INFO  - bbe2eaedfc8e Download complete
+2026-06-08T14:26:26.584Z INFO  - ed7ece8f6dfa Downloading 131KB / 1MB
+2026-06-08T14:26:26.590Z INFO  - 6dd9cbca578d Downloading 213KB / 213KB
+2026-06-08T14:26:26.590Z INFO  - 527a6bde68d8 Downloading 282KB / 282KB
+2026-06-08T14:26:26.596Z INFO  - ed37f37730ed Downloading 180B / 180B
+2026-06-08T14:26:26.788Z INFO  - c345173e0856 Download complete
+2026-06-08T14:26:26.791Z INFO  - ed7ece8f6dfa Downloading 1MB / 1MB
+2026-06-08T14:26:26.804Z INFO  - 6dd9cbca578d Verifying Checksum
+2026-06-08T14:26:26.818Z INFO  - 6dd9cbca578d Download complete
+2026-06-08T14:26:26.825Z INFO  - 527a6bde68d8 Verifying Checksum
+2026-06-08T14:26:26.825Z INFO  - 527a6bde68d8 Download complete
+2026-06-08T14:26:26.825Z INFO  - ed37f37730ed Verifying Checksum
+2026-06-08T14:26:26.825Z INFO  - ed37f37730ed Download complete
+2026-06-08T14:26:26.825Z INFO  - 31eeacecc395 Downloading 1MB / 3MB
+2026-06-08T14:26:26.825Z INFO  - ed7ece8f6dfa Verifying Checksum
+2026-06-08T14:26:26.825Z INFO  - ed7ece8f6dfa Download complete
+2026-06-08T14:26:26.826Z INFO  - e26c5a3ec973 Downloading 323KB / 1MB
+2026-06-08T14:26:26.826Z INFO  - 26a1b3a42cc0 Downloading 347KB / 347KB
+2026-06-08T14:26:26.826Z INFO  - 1567f1829806 Downloading 945B / 945B
+2026-06-08T14:26:26.826Z INFO  - 76725de00197 Downloading 1KB / 1KB
+2026-06-08T14:26:26.826Z INFO  - fd6dd4c8d678 Downloading 138B / 138B
+2026-06-08T14:26:26.826Z INFO  - 26a1b3a42cc0 Verifying Checksum
+2026-06-08T14:26:26.826Z INFO  - 26a1b3a42cc0 Download complete
+2026-06-08T14:26:26.826Z INFO  - 1567f1829806 Verifying Checksum
+2026-06-08T14:26:26.826Z INFO  - 1567f1829806 Download complete
+2026-06-08T14:26:26.826Z INFO  - 76725de00197 Verifying Checksum
+2026-06-08T14:26:26.826Z INFO  - 76725de00197 Download complete
+2026-06-08T14:26:26.826Z INFO  - fd6dd4c8d678 Verifying Checksum
+2026-06-08T14:26:26.972Z INFO  - fd6dd4c8d678 Download complete
+2026-06-08T14:26:26.974Z INFO  - e26c5a3ec973 Downloading 515KB / 1MB
+2026-06-08T14:26:26.974Z INFO  - d99e5bb954f8 Downloading 1KB / 1KB
+2026-06-08T14:26:26.974Z INFO  - 83466d2000ee Downloading 1KB / 1KB
+2026-06-08T14:26:26.974Z INFO  - d99e5bb954f8 Verifying Checksum
+2026-06-08T14:26:26.998Z INFO  - d99e5bb954f8 Download complete
+2026-06-08T14:26:26.998Z INFO  - 83466d2000ee Verifying Checksum
+2026-06-08T14:26:26.998Z INFO  - 83466d2000ee Download complete
+2026-06-08T14:26:27.098Z INFO  - 31eeacecc395 Downloading 1MB / 3MB
+2026-06-08T14:26:27.107Z INFO  - e26c5a3ec973 Downloading 835KB / 1MB
+2026-06-08T14:26:27.113Z INFO  - e26c5a3ec973 Downloading 1MB / 1MB
+2026-06-08T14:26:27.115Z INFO  - 907f1eeb55fc Downloading 471KB / 21MB
+2026-06-08T14:26:27.129Z INFO  - 708274aafe49 Downloading 963KB / 46MB
+2026-06-08T14:26:27.131Z INFO  - 6d2915de9c4e Downloading 515KB / 55MB
+2026-06-08T14:26:27.145Z INFO  - 79f13eaf9876 Downloading 715KB / 1MB
+2026-06-08T14:26:27.145Z INFO  - 46bd706e5768 Downloading 151B / 151B
+2026-06-08T14:26:27.145Z INFO  - 68d635433be4 Downloading 270B / 270B
+2026-06-08T14:26:27.146Z INFO  - 768bc9ec69ed Downloading 1KB / 1KB
+2026-06-08T14:26:27.146Z INFO  - 38e7a8eef264 Downloading 3KB / 3KB
+2026-06-08T14:26:27.146Z INFO  - 5970507ff8db Downloading 10KB / 10KB
+2026-06-08T14:26:27.146Z INFO  - 79f13eaf9876 Verifying Checksum
+2026-06-08T14:26:27.146Z INFO  - 79f13eaf9876 Download complete
+2026-06-08T14:26:27.146Z INFO  - e26c5a3ec973 Verifying Checksum
+2026-06-08T14:26:27.146Z INFO  - e26c5a3ec973 Download complete
+2026-06-08T14:26:27.146Z INFO  - 46bd706e5768 Verifying Checksum
+2026-06-08T14:26:27.146Z INFO  - 46bd706e5768 Download complete
+2026-06-08T14:26:27.146Z INFO  - 68d635433be4 Verifying Checksum
+2026-06-08T14:26:27.146Z INFO  - 68d635433be4 Download complete
+2026-06-08T14:26:27.146Z INFO  - 38e7a8eef264 Verifying Checksum
+2026-06-08T14:26:27.146Z INFO  - 38e7a8eef264 Download complete
+2026-06-08T14:26:27.146Z INFO  - 5970507ff8db Verifying Checksum
+2026-06-08T14:26:27.146Z INFO  - 5970507ff8db Download complete
+2026-06-08T14:26:27.147Z INFO  - 768bc9ec69ed Verifying Checksum
+2026-06-08T14:26:27.147Z INFO  - 768bc9ec69ed Download complete
+2026-06-08T14:26:27.226Z INFO  - 4661ae366699 Downloading 1MB / 40MB
+2026-06-08T14:26:27.248Z INFO  - 0ba523716d9d Downloading 419B / 419B
+2026-06-08T14:26:27.249Z INFO  - d302dc955f28 Downloading 125B / 125B
+2026-06-08T14:26:27.249Z INFO  - e7f0f2eee336 Downloading 1KB / 1KB
+2026-06-08T14:26:27.249Z INFO  - 79a3f2772577 Downloading 270B / 270B
+2026-06-08T14:26:27.249Z INFO  - 79a3f2772577 Verifying Checksum
+2026-06-08T14:26:27.249Z INFO  - 79a3f2772577 Download complete
+2026-06-08T14:26:27.249Z INFO  - 0ba523716d9d Verifying Checksum
+2026-06-08T14:26:27.250Z INFO  - 0ba523716d9d Download complete
+2026-06-08T14:26:27.250Z INFO  - d302dc955f28 Verifying Checksum
+2026-06-08T14:26:27.250Z INFO  - d302dc955f28 Download complete
+2026-06-08T14:26:27.250Z INFO  - e7f0f2eee336 Verifying Checksum
+2026-06-08T14:26:27.250Z INFO  - e7f0f2eee336 Download complete
+2026-06-08T14:26:27.250Z INFO  - 0c1b62ff2d17 Downloading 134B / 134B
+2026-06-08T14:26:27.250Z INFO  - 0c1b62ff2d17 Verifying Checksum
+2026-06-08T14:26:27.250Z INFO  - 0c1b62ff2d17 Download complete
+2026-06-08T14:26:27.306Z INFO  - 5231cfa7d7b9 Downloading 1MB / 6MB
+2026-06-08T14:26:27.313Z INFO  - 31eeacecc395 Downloading 1MB / 3MB
+2026-06-08T14:26:27.321Z INFO  - 6d2915de9c4e Downloading 1MB / 55MB
+2026-06-08T14:26:27.321Z INFO  - 708274aafe49 Downloading 1MB / 46MB
+2026-06-08T14:26:27.453Z INFO  - ba0680bad4c6 Downloading 515KB / 67MB
+2026-06-08T14:26:27.533Z INFO  - 708274aafe49 Downloading 2MB / 46MB
+2026-06-08T14:26:27.534Z INFO  - f5286372dde5 Downloading 171KB / 1MB
+2026-06-08T14:26:27.535Z INFO  - 5231cfa7d7b9 Downloading 2MB / 6MB
+2026-06-08T14:26:27.605Z INFO  - f5286372dde5 Downloading 715KB / 1MB
+2026-06-08T14:26:27.712Z INFO  - 5231cfa7d7b9 Downloading 2MB / 6MB
+2026-06-08T14:26:27.751Z INFO  - 907f1eeb55fc Downloading 2MB / 21MB
+2026-06-08T14:26:27.864Z INFO  - 907f1eeb55fc Downloading 3MB / 21MB
+2026-06-08T14:26:27.909Z INFO  - 708274aafe49 Downloading 3MB / 46MB
+2026-06-08T14:26:27.933Z INFO  - f5286372dde5 Downloading 1MB / 1MB
+2026-06-08T14:26:27.936Z INFO  - 4661ae366699 Downloading 3MB / 40MB
+2026-06-08T14:26:28.034Z INFO  - 6d2915de9c4e Downloading 2MB / 55MB
+2026-06-08T14:26:28.088Z INFO  - f5286372dde5 Downloading 1MB / 1MB
+2026-06-08T14:26:28.206Z INFO  - 708274aafe49 Downloading 4MB / 46MB
+2026-06-08T14:26:28.212Z INFO  - 5231cfa7d7b9 Downloading 3MB / 6MB
+2026-06-08T14:26:28.232Z INFO  - f5286372dde5 Verifying Checksum
+2026-06-08T14:26:28.232Z INFO  - f5286372dde5 Download complete
+2026-06-08T14:26:28.243Z INFO  - ba0680bad4c6 Downloading 3MB / 67MB
+2026-06-08T14:26:28.371Z INFO  - 708274aafe49 Downloading 5MB / 46MB
+2026-06-08T14:26:28.407Z INFO  - ba0680bad4c6 Downloading 4MB / 67MB
+2026-06-08T14:26:28.408Z INFO  - 31eeacecc395 Verifying Checksum
+2026-06-08T14:26:28.408Z INFO  - 31eeacecc395 Download complete
+2026-06-08T14:26:28.409Z INFO  - 4661ae366699 Downloading 4MB / 40MB
+2026-06-08T14:26:28.431Z INFO  - 5231cfa7d7b9 Downloading 4MB / 6MB
+2026-06-08T14:26:28.534Z INFO  - 5231cfa7d7b9 Downloading 4MB / 6MB
+2026-06-08T14:26:28.685Z INFO  - 907f1eeb55fc Downloading 4MB / 21MB
+2026-06-08T14:26:28.688Z INFO  - 6d2915de9c4e Downloading 3MB / 55MB
+2026-06-08T14:26:28.705Z INFO  - 4661ae366699 Downloading 5MB / 40MB
+2026-06-08T14:26:28.705Z INFO  - 708274aafe49 Downloading 6MB / 46MB
+2026-06-08T14:26:28.817Z INFO  - 5231cfa7d7b9 Downloading 5MB / 6MB
+2026-06-08T14:26:29.005Z INFO  - 708274aafe49 Downloading 7MB / 46MB
+2026-06-08T14:26:29.145Z INFO  - ba0680bad4c6 Downloading 6MB / 67MB
+2026-06-08T14:26:29.153Z INFO  - 6d2915de9c4e Downloading 4MB / 55MB
+2026-06-08T14:26:29.289Z INFO  - 907f1eeb55fc Downloading 7MB / 21MB
+2026-06-08T14:26:29.421Z INFO  - 5231cfa7d7b9 Verifying Checksum
+2026-06-08T14:26:29.421Z INFO  - 5231cfa7d7b9 Download complete
+2026-06-08T14:26:29.692Z INFO  - 4661ae366699 Downloading 6MB / 40MB
+2026-06-08T14:26:29.750Z INFO  - ba0680bad4c6 Downloading 8MB / 67MB
+2026-06-08T14:26:29.856Z INFO  - 4661ae366699 Downloading 6MB / 40MB
+2026-06-08T14:26:30.120Z INFO  - 6d2915de9c4e Downloading 6MB / 55MB
+2026-06-08T14:26:30.278Z INFO  - 907f1eeb55fc Downloading 8MB / 21MB
+2026-06-08T14:26:30.319Z INFO  - 4661ae366699 Downloading 7MB / 40MB
+2026-06-08T14:26:30.351Z INFO  - 708274aafe49 Downloading 9MB / 46MB
+2026-06-08T14:26:30.498Z INFO  - ba0680bad4c6 Downloading 9MB / 67MB
+2026-06-08T14:26:30.569Z INFO  - 4661ae366699 Downloading 8MB / 40MB
+2026-06-08T14:26:30.607Z INFO  - 6d2915de9c4e Downloading 7MB / 55MB
+2026-06-08T14:26:30.669Z INFO  - 708274aafe49 Downloading 10MB / 46MB
+2026-06-08T14:26:30.709Z INFO  - ba0680bad4c6 Downloading 10MB / 67MB
+2026-06-08T14:26:30.736Z INFO  - 4661ae366699 Downloading 9MB / 40MB
+2026-06-08T14:26:30.946Z INFO  - 907f1eeb55fc Downloading 9MB / 21MB
+2026-06-08T14:26:30.976Z INFO  - 4661ae366699 Downloading 10MB / 40MB
+2026-06-08T14:26:31.073Z INFO  - 6d2915de9c4e Downloading 9MB / 55MB
+2026-06-08T14:26:31.074Z INFO  - 708274aafe49 Downloading 11MB / 46MB
+2026-06-08T14:26:31.272Z INFO  - 4661ae366699 Downloading 10MB / 40MB
+2026-06-08T14:26:31.365Z INFO  - 6d2915de9c4e Downloading 10MB / 55MB
+2026-06-08T14:26:31.504Z INFO  - ba0680bad4c6 Downloading 12MB / 67MB
+2026-06-08T14:26:31.584Z INFO  - 6d2915de9c4e Downloading 11MB / 55MB
+2026-06-08T14:26:31.632Z INFO  - 4661ae366699 Downloading 11MB / 40MB
+2026-06-08T14:26:31.670Z INFO  - ba0680bad4c6 Downloading 12MB / 67MB
+2026-06-08T14:26:31.873Z INFO  - 6d2915de9c4e Downloading 12MB / 55MB
+2026-06-08T14:26:31.930Z INFO  - 4661ae366699 Downloading 13MB / 40MB
+2026-06-08T14:26:31.960Z INFO  - 708274aafe49 Downloading 13MB / 46MB
+2026-06-08T14:26:32.137Z INFO  - ba0680bad4c6 Downloading 13MB / 67MB
+2026-06-08T14:26:32.212Z INFO  - 708274aafe49 Downloading 14MB / 46MB
+2026-06-08T14:26:32.257Z INFO  - 4661ae366699 Downloading 13MB / 40MB
+2026-06-08T14:26:32.295Z INFO  - 907f1eeb55fc Downloading 13MB / 21MB
+2026-06-08T14:26:32.387Z INFO  - ba0680bad4c6 Downloading 15MB / 67MB
+2026-06-08T14:26:32.446Z INFO  - 6d2915de9c4e Downloading 13MB / 55MB
+2026-06-08T14:26:32.490Z INFO  - 708274aafe49 Downloading 15MB / 46MB
+2026-06-08T14:26:32.620Z INFO  - 907f1eeb55fc Downloading 14MB / 21MB
+2026-06-08T14:26:32.651Z INFO  - 4661ae366699 Downloading 14MB / 40MB
+2026-06-08T14:26:32.668Z INFO  - 6d2915de9c4e Downloading 14MB / 55MB
+2026-06-08T14:26:32.849Z INFO  - 708274aafe49 Downloading 15MB / 46MB
+2026-06-08T14:26:32.915Z INFO  - ba0680bad4c6 Downloading 16MB / 67MB
+2026-06-08T14:26:32.975Z INFO  - 907f1eeb55fc Downloading 15MB / 21MB
+2026-06-08T14:26:32.987Z INFO  - 4661ae366699 Downloading 15MB / 40MB
+2026-06-08T14:26:33.145Z INFO  - 4661ae366699 Downloading 16MB / 40MB
+2026-06-08T14:26:33.172Z INFO  - ba0680bad4c6 Downloading 17MB / 67MB
+2026-06-08T14:26:33.195Z INFO  - 907f1eeb55fc Downloading 15MB / 21MB
+2026-06-08T14:26:33.285Z INFO  - 6d2915de9c4e Downloading 15MB / 55MB
+2026-06-08T14:26:33.395Z INFO  - 6d2915de9c4e Downloading 16MB / 55MB
+2026-06-08T14:26:33.569Z INFO  - 907f1eeb55fc Downloading 16MB / 21MB
+2026-06-08T14:26:33.579Z INFO  - ba0680bad4c6 Downloading 18MB / 67MB
+2026-06-08T14:26:33.767Z INFO  - 6d2915de9c4e Downloading 18MB / 55MB
+2026-06-08T14:26:33.830Z INFO  - 4661ae366699 Downloading 19MB / 40MB
+2026-06-08T14:26:33.933Z INFO  - 708274aafe49 Downloading 20MB / 46MB
+2026-06-08T14:26:33.955Z INFO  - 4661ae366699 Downloading 20MB / 40MB
+2026-06-08T14:26:34.035Z INFO  - 6d2915de9c4e Downloading 19MB / 55MB
+2026-06-08T14:26:34.038Z INFO  - 708274aafe49 Downloading 21MB / 46MB
+2026-06-08T14:26:34.112Z INFO  - 4661ae366699 Downloading 21MB / 40MB
+2026-06-08T14:26:34.910Z INFO  - 907f1eeb55fc Verifying Checksum
+2026-06-08T14:26:34.911Z INFO  - 907f1eeb55fc Download complete
+2026-06-08T14:26:34.911Z INFO  - ba0680bad4c6 Downloading 21MB / 67MB
+2026-06-08T14:26:34.911Z INFO  - 4661ae366699 Downloading 23MB / 40MB
+2026-06-08T14:26:34.911Z INFO  - 708274aafe49 Downloading 23MB / 46MB
+2026-06-08T14:26:34.911Z INFO  - 708274aafe49 Downloading 24MB / 46MB
+2026-06-08T14:26:34.911Z INFO  - 4661ae366699 Downloading 24MB / 40MB
+2026-06-08T14:26:34.912Z INFO  - 708274aafe49 Downloading 25MB / 46MB
+2026-06-08T14:26:34.912Z INFO  - 6d2915de9c4e Downloading 22MB / 55MB
+2026-06-08T14:26:35.001Z INFO  - ba0680bad4c6 Downloading 24MB / 67MB
+2026-06-08T14:26:35.043Z INFO  - 708274aafe49 Downloading 26MB / 46MB
+2026-06-08T14:26:35.141Z INFO  - 6d2915de9c4e Downloading 23MB / 55MB
+2026-06-08T14:26:35.172Z INFO  - 708274aafe49 Downloading 27MB / 46MB
+2026-06-08T14:26:35.498Z INFO  - 6d2915de9c4e Downloading 24MB / 55MB
+2026-06-08T14:26:35.500Z INFO  - 4661ae366699 Downloading 27MB / 40MB
+2026-06-08T14:26:35.570Z INFO  - 708274aafe49 Downloading 29MB / 46MB
+2026-06-08T14:26:35.616Z INFO  - 4661ae366699 Downloading 28MB / 40MB
+2026-06-08T14:26:35.630Z INFO  - 6d2915de9c4e Downloading 26MB / 55MB
+2026-06-08T14:26:35.687Z INFO  - 708274aafe49 Downloading 30MB / 46MB
+2026-06-08T14:26:35.733Z INFO  - ba0680bad4c6 Downloading 29MB / 67MB
+2026-06-08T14:26:35.759Z INFO  - 6d2915de9c4e Downloading 27MB / 55MB
+2026-06-08T14:26:35.957Z INFO  - 4661ae366699 Downloading 31MB / 40MB
+2026-06-08T14:26:36.036Z INFO  - 708274aafe49 Downloading 32MB / 46MB
+2026-06-08T14:26:36.110Z INFO  - 4661ae366699 Downloading 31MB / 40MB
+2026-06-08T14:26:36.212Z INFO  - 4661ae366699 Downloading 32MB / 40MB
+2026-06-08T14:26:36.262Z INFO  - 6d2915de9c4e Downloading 31MB / 55MB
+2026-06-08T14:26:36.414Z INFO  - 6d2915de9c4e Downloading 32MB / 55MB
+2026-06-08T14:26:36.482Z INFO  - ba0680bad4c6 Downloading 35MB / 67MB
+2026-06-08T14:26:36.511Z INFO  - 4661ae366699 Downloading 35MB / 40MB
+2026-06-08T14:26:36.570Z INFO  - 6d2915de9c4e Downloading 33MB / 55MB
+2026-06-08T14:26:36.634Z INFO  - ba0680bad4c6 Downloading 36MB / 67MB
+2026-06-08T14:26:36.665Z INFO  - 6d2915de9c4e Downloading 35MB / 55MB
+2026-06-08T14:26:36.754Z INFO  - 708274aafe49 Downloading 37MB / 46MB
+2026-06-08T14:26:36.755Z INFO  - ba0680bad4c6 Downloading 37MB / 67MB
+2026-06-08T14:26:36.835Z INFO  - 6d2915de9c4e Downloading 36MB / 55MB
+2026-06-08T14:26:36.837Z INFO  - 708274aafe49 Downloading 37MB / 46MB
+2026-06-08T14:26:36.957Z INFO  - 4661ae366699 Downloading 40MB / 40MB
+2026-06-08T14:26:36.974Z INFO  - ba0680bad4c6 Downloading 39MB / 67MB
+2026-06-08T14:26:37.001Z INFO  - 4661ae366699 Verifying Checksum
+2026-06-08T14:26:37.019Z INFO  - 4661ae366699 Download complete
+2026-06-08T14:26:37.044Z INFO  - 708274aafe49 Downloading 38MB / 46MB
+2026-06-08T14:26:37.084Z INFO  - ba0680bad4c6 Downloading 40MB / 67MB
+2026-06-08T14:26:37.175Z INFO  - 708274aafe49 Downloading 39MB / 46MB
+2026-06-08T14:26:37.182Z INFO  - ba0680bad4c6 Downloading 41MB / 67MB
+2026-06-08T14:26:37.204Z INFO  - 6d2915de9c4e Downloading 39MB / 55MB
+2026-06-08T14:26:37.313Z INFO  - 708274aafe49 Downloading 41MB / 46MB
+2026-06-08T14:26:37.403Z INFO  - ba0680bad4c6 Downloading 43MB / 67MB
+2026-06-08T14:26:37.478Z INFO  - 6d2915de9c4e Downloading 41MB / 55MB
+2026-06-08T14:26:37.486Z INFO  - ba0680bad4c6 Downloading 44MB / 67MB
+2026-06-08T14:26:38.014Z INFO  - 708274aafe49 Verifying Checksum
+2026-06-08T14:26:38.023Z INFO  - 708274aafe49 Download complete
+2026-06-08T14:26:38.349Z INFO  - ba0680bad4c6 Downloading 52MB / 67MB
+2026-06-08T14:26:39.457Z INFO  - 6d2915de9c4e Downloading 50MB / 55MB
+2026-06-08T14:26:39.462Z INFO  - ba0680bad4c6 Downloading 55MB / 67MB
+2026-06-08T14:26:39.462Z INFO  - 6d2915de9c4e Downloading 51MB / 55MB
+2026-06-08T14:26:40.465Z INFO  - 708274aafe49 Extracting 960KB / 46MB
+2026-06-08T14:26:40.466Z INFO  - ba0680bad4c6 Downloading 56MB / 67MB
+2026-06-08T14:26:40.470Z INFO  - 6d2915de9c4e Downloading 53MB / 55MB
+2026-06-08T14:26:40.471Z INFO  - ba0680bad4c6 Downloading 57MB / 67MB
+2026-06-08T14:26:40.471Z INFO  - 6d2915de9c4e Download complete
+2026-06-08T14:26:40.471Z INFO  - ba0680bad4c6 Downloading 58MB / 67MB
+2026-06-08T14:26:40.471Z INFO  - 708274aafe49 Extracting 1MB / 46MB
+2026-06-08T14:26:40.471Z INFO  - ba0680bad4c6 Downloading 59MB / 67MB
+2026-06-08T14:26:40.471Z INFO  - 708274aafe49 Extracting 2MB / 46MB
+2026-06-08T14:26:40.471Z INFO  - ba0680bad4c6 Downloading 63MB / 67MB
+2026-06-08T14:26:40.594Z INFO  - ba0680bad4c6 Downloading 64MB / 67MB
+2026-06-08T14:26:40.709Z INFO  - ba0680bad4c6 Downloading 65MB / 67MB
+2026-06-08T14:26:40.890Z INFO  - ba0680bad4c6 Downloading 66MB / 67MB
+2026-06-08T14:26:40.986Z INFO  - ba0680bad4c6 Verifying Checksum
+2026-06-08T14:26:41.018Z INFO  - ba0680bad4c6 Download complete
+2026-06-08T14:26:41.513Z INFO  - 708274aafe49 Extracting 3MB / 46MB
+2026-06-08T14:26:42.359Z INFO  - 708274aafe49 Extracting 4MB / 46MB
+2026-06-08T14:26:42.776Z INFO  - 708274aafe49 Extracting 5MB / 46MB
+2026-06-08T14:26:43.490Z INFO  - 708274aafe49 Extracting 6MB / 46MB
+2026-06-08T14:26:44.224Z INFO  - 708274aafe49 Extracting 7MB / 46MB
+2026-06-08T14:26:45.025Z INFO  - 708274aafe49 Extracting 8MB / 46MB
+2026-06-08T14:26:46.373Z INFO  - 708274aafe49 Extracting 9MB / 46MB
+2026-06-08T14:26:46.920Z INFO  - 708274aafe49 Extracting 10MB / 46MB
+2026-06-08T14:26:47.260Z INFO  - 708274aafe49 Extracting 11MB / 46MB
+2026-06-08T14:26:47.404Z INFO  - 708274aafe49 Extracting 12MB / 46MB
+2026-06-08T14:26:48.101Z INFO  - 708274aafe49 Extracting 15MB / 46MB
+2026-06-08T14:26:48.996Z INFO  - 708274aafe49 Extracting 18MB / 46MB
+2026-06-08T14:26:49.178Z INFO  - 708274aafe49 Extracting 19MB / 46MB
+2026-06-08T14:26:49.528Z INFO  - 708274aafe49 Extracting 20MB / 46MB
+2026-06-08T14:26:50.370Z INFO  - 708274aafe49 Extracting 22MB / 46MB
+2026-06-08T14:26:51.272Z INFO  - 708274aafe49 Extracting 23MB / 46MB
+2026-06-08T14:26:51.501Z INFO  - 708274aafe49 Extracting 24MB / 46MB
+2026-06-08T14:26:52.057Z INFO  - 708274aafe49 Extracting 25MB / 46MB
+2026-06-08T14:26:52.738Z INFO  - 708274aafe49 Extracting 29MB / 46MB
+2026-06-08T14:26:52.964Z INFO  - 708274aafe49 Extracting 30MB / 46MB
+2026-06-08T14:26:53.365Z INFO  - 708274aafe49 Extracting 31MB / 46MB
+2026-06-08T14:26:53.615Z INFO  - 708274aafe49 Extracting 32MB / 46MB
+2026-06-08T14:26:53.958Z INFO  - 708274aafe49 Extracting 33MB / 46MB
+2026-06-08T14:26:54.169Z INFO  - 708274aafe49 Extracting 34MB / 46MB
+2026-06-08T14:26:54.511Z INFO  - 708274aafe49 Extracting 35MB / 46MB
+2026-06-08T14:26:54.767Z INFO  - 708274aafe49 Extracting 36MB / 46MB
+2026-06-08T14:26:55.179Z INFO  - 708274aafe49 Extracting 37MB / 46MB
+2026-06-08T14:26:55.480Z INFO  - 708274aafe49 Extracting 37MB / 46MB
+2026-06-08T14:26:55.828Z INFO  - 708274aafe49 Extracting 38MB / 46MB
+2026-06-08T14:26:56.313Z INFO  - 708274aafe49 Extracting 39MB / 46MB
+2026-06-08T14:26:56.582Z INFO  - 708274aafe49 Extracting 40MB / 46MB
+2026-06-08T14:26:56.914Z INFO  - 708274aafe49 Extracting 41MB / 46MB
+2026-06-08T14:26:57.281Z INFO  - 708274aafe49 Extracting 42MB / 46MB
+2026-06-08T14:26:58.261Z INFO  - 708274aafe49 Extracting 43MB / 46MB
+2026-06-08T14:26:58.720Z INFO  - 708274aafe49 Extracting 44MB / 46MB
+2026-06-08T14:27:01.130Z INFO  - 708274aafe49 Extracting 45MB / 46MB
+2026-06-08T14:27:02.518Z INFO  - 708274aafe49 Extracting 46MB / 46MB
+2026-06-08T14:27:02.674Z INFO  - 708274aafe49 Pull complete
+2026-06-08T14:27:04.650Z INFO  - 4661ae366699 Extracting 4MB / 40MB
+2026-06-08T14:27:04.895Z INFO  - 4661ae366699 Extracting 5MB / 40MB
+2026-06-08T14:27:05.695Z INFO  - 4661ae366699 Extracting 9MB / 40MB
+2026-06-08T14:27:06.148Z INFO  - 4661ae366699 Extracting 10MB / 40MB
+2026-06-08T14:27:06.781Z INFO  - 4661ae366699 Extracting 11MB / 40MB
+2026-06-08T14:27:07.001Z INFO  - 4661ae366699 Extracting 12MB / 40MB
+2026-06-08T14:27:07.113Z INFO  - 4661ae366699 Extracting 13MB / 40MB
+2026-06-08T14:27:08.875Z INFO  - 4661ae366699 Extracting 18MB / 40MB
+2026-06-08T14:27:09.244Z INFO  - 4661ae366699 Extracting 19MB / 40MB
+2026-06-08T14:27:09.612Z INFO  - 4661ae366699 Extracting 20MB / 40MB
+2026-06-08T14:27:09.983Z INFO  - 4661ae366699 Extracting 21MB / 40MB
+2026-06-08T14:27:10.812Z INFO  - 4661ae366699 Extracting 22MB / 40MB
+2026-06-08T14:27:11.228Z INFO  - 4661ae366699 Extracting 23MB / 40MB
+2026-06-08T14:27:11.964Z INFO  - 4661ae366699 Extracting 24MB / 40MB
+2026-06-08T14:27:12.633Z INFO  - 4661ae366699 Extracting 24MB / 40MB
+2026-06-08T14:27:14.971Z INFO  - 4661ae366699 Extracting 25MB / 40MB
+2026-06-08T14:27:16.082Z INFO  - 4661ae366699 Extracting 26MB / 40MB
+2026-06-08T14:27:17.189Z INFO  - 4661ae366699 Extracting 29MB / 40MB
+2026-06-08T14:27:17.749Z INFO  - 4661ae366699 Extracting 31MB / 40MB
+2026-06-08T14:27:18.125Z INFO  - 4661ae366699 Extracting 31MB / 40MB
+2026-06-08T14:27:18.525Z INFO  - 4661ae366699 Extracting 33MB / 40MB
+2026-06-08T14:27:18.901Z INFO  - 4661ae366699 Extracting 34MB / 40MB
+2026-06-08T14:27:19.196Z INFO  - 4661ae366699 Extracting 35MB / 40MB
+2026-06-08T14:27:19.455Z INFO  - 4661ae366699 Extracting 36MB / 40MB
+2026-06-08T14:27:19.671Z INFO  - 4661ae366699 Extracting 36MB / 40MB
+2026-06-08T14:27:20.154Z INFO  - 4661ae366699 Extracting 37MB / 40MB
+2026-06-08T14:27:20.784Z INFO  - 4661ae366699 Extracting 38MB / 40MB
+2026-06-08T14:27:21.155Z INFO  - 4661ae366699 Extracting 39MB / 40MB
+2026-06-08T14:27:21.606Z INFO  - 4661ae366699 Extracting 40MB / 40MB
+2026-06-08T14:27:23.105Z INFO  - 4661ae366699 Extracting 40MB / 40MB
+2026-06-08T14:27:23.664Z INFO  - 4661ae366699 Pull complete
+2026-06-08T14:27:24.052Z INFO  - 31eeacecc395 Extracting 256KB / 3MB
+2026-06-08T14:27:24.354Z INFO  - 31eeacecc395 Extracting 896KB / 3MB
+2026-06-08T14:27:24.907Z INFO  - 31eeacecc395 Extracting 1MB / 3MB
+2026-06-08T14:27:25.812Z INFO  - 31eeacecc395 Extracting 3MB / 3MB
+2026-06-08T14:27:25.954Z INFO  - 31eeacecc395 Extracting 3MB / 3MB
+2026-06-08T14:27:26.019Z INFO  - 31eeacecc395 Extracting 3MB / 3MB
+2026-06-08T14:27:26.253Z INFO  - 31eeacecc395 Pull complete
+2026-06-08T14:27:26.268Z INFO  - 43f014fdae40 Extracting 388B / 388B
+2026-06-08T14:27:26.411Z INFO  - 43f014fdae40 Extracting 388B / 388B
+2026-06-08T14:27:26.626Z INFO  - 43f014fdae40 Pull complete
+2026-06-08T14:27:26.646Z INFO  - 29784dae2c21 Extracting 131B / 131B
+2026-06-08T14:27:26.773Z INFO  - 29784dae2c21 Extracting 131B / 131B
+2026-06-08T14:27:26.997Z INFO  - 29784dae2c21 Pull complete
+2026-06-08T14:27:27.026Z INFO  - 6dd9cbca578d Extracting 32KB / 213KB
+2026-06-08T14:27:27.385Z INFO  - 6dd9cbca578d Extracting 213KB / 213KB
+2026-06-08T14:27:27.487Z INFO  - 6dd9cbca578d Extracting 213KB / 213KB
+2026-06-08T14:27:27.587Z INFO  - 6dd9cbca578d Pull complete
+2026-06-08T14:27:27.657Z INFO  - 11014ab7230b Extracting 2KB / 2KB
+2026-06-08T14:27:27.911Z INFO  - 11014ab7230b Extracting 2KB / 2KB
+2026-06-08T14:27:28.023Z INFO  - 11014ab7230b Pull complete
+2026-06-08T14:27:29.204Z INFO  - 26a1b3a42cc0 Extracting 64KB / 347KB
+2026-06-08T14:27:29.456Z INFO  - 26a1b3a42cc0 Extracting 288KB / 347KB
+2026-06-08T14:27:29.686Z INFO  - 26a1b3a42cc0 Extracting 347KB / 347KB
+2026-06-08T14:27:29.761Z INFO  - 26a1b3a42cc0 Extracting 347KB / 347KB
+2026-06-08T14:27:29.966Z INFO  - 26a1b3a42cc0 Pull complete
+2026-06-08T14:27:29.999Z INFO  - e697004245fc Extracting 186B / 186B
+2026-06-08T14:27:30.083Z INFO  - e697004245fc Extracting 186B / 186B
+2026-06-08T14:27:30.201Z INFO  - e697004245fc Pull complete
+2026-06-08T14:27:30.240Z INFO  - 79f13eaf9876 Extracting 32KB / 1MB
+2026-06-08T14:27:31.440Z INFO  - 79f13eaf9876 Extracting 1MB / 1MB
+2026-06-08T14:27:31.476Z INFO  - 79f13eaf9876 Extracting 1MB / 1MB
+2026-06-08T14:27:31.679Z INFO  - 79f13eaf9876 Pull complete
+2026-06-08T14:27:32.072Z INFO  - c345173e0856 Extracting 36KB / 36KB
+2026-06-08T14:27:32.231Z INFO  - c345173e0856 Pull complete
+2026-06-08T14:27:32.252Z INFO  - f919af1bf8ea Extracting 12KB / 12KB
+2026-06-08T14:27:32.519Z INFO  - f919af1bf8ea Extracting 12KB / 12KB
+2026-06-08T14:27:32.687Z INFO  - f919af1bf8ea Pull complete
+2026-06-08T14:27:32.800Z INFO  - bbe2eaedfc8e Extracting 16KB / 16KB
+2026-06-08T14:27:33.030Z INFO  - bbe2eaedfc8e Extracting 16KB / 16KB
+2026-06-08T14:27:33.359Z INFO  - bbe2eaedfc8e Pull complete
+2026-06-08T14:27:33.539Z INFO  - 527a6bde68d8 Extracting 64KB / 282KB
+2026-06-08T14:27:33.751Z INFO  - 527a6bde68d8 Extracting 282KB / 282KB
+2026-06-08T14:27:33.790Z INFO  - 527a6bde68d8 Extracting 282KB / 282KB
+2026-06-08T14:27:34.076Z INFO  - 527a6bde68d8 Pull complete
+2026-06-08T14:27:34.211Z INFO  - 133ca4d3a0b2 Extracting 10KB / 10KB
+2026-06-08T14:27:34.345Z INFO  - 133ca4d3a0b2 Extracting 10KB / 10KB
+2026-06-08T14:27:34.474Z INFO  - 133ca4d3a0b2 Pull complete
+2026-06-08T14:27:34.535Z INFO  - e26c5a3ec973 Extracting 32KB / 1MB
+2026-06-08T14:27:34.922Z INFO  - e26c5a3ec973 Extracting 1MB / 1MB
+2026-06-08T14:27:34.961Z INFO  - e26c5a3ec973 Extracting 1MB / 1MB
+2026-06-08T14:27:35.150Z INFO  - e26c5a3ec973 Pull complete
+2026-06-08T14:27:35.263Z INFO  - ed7ece8f6dfa Extracting 32KB / 1MB
+2026-06-08T14:27:35.712Z INFO  - ed7ece8f6dfa Extracting 128KB / 1MB
+2026-06-08T14:27:35.869Z INFO  - ed7ece8f6dfa Extracting 352KB / 1MB
+2026-06-08T14:27:36.449Z INFO  - ed7ece8f6dfa Extracting 864KB / 1MB
+2026-06-08T14:27:36.575Z INFO  - ed7ece8f6dfa Extracting 928KB / 1MB
+2026-06-08T14:27:36.809Z INFO  - ed7ece8f6dfa Extracting 1MB / 1MB
+2026-06-08T14:27:37.004Z INFO  - ed7ece8f6dfa Pull complete
+2026-06-08T14:27:37.105Z INFO  - 4ced828bbb45 Extracting 3KB / 3KB
+2026-06-08T14:27:37.339Z INFO  - 4ced828bbb45 Extracting 3KB / 3KB
+2026-06-08T14:27:37.465Z INFO  - 4ced828bbb45 Pull complete
+2026-06-08T14:27:37.505Z INFO  - 4f4fb700ef54 Extracting 32B / 32B
+2026-06-08T14:27:37.689Z INFO  - 4f4fb700ef54 Extracting 32B / 32B
+2026-06-08T14:27:37.892Z INFO  - 4f4fb700ef54 Pull complete
+2026-06-08T14:27:38.471Z INFO  - 6d2915de9c4e Extracting 544KB / 55MB
+2026-06-08T14:27:39.066Z INFO  - 6d2915de9c4e Extracting 1MB / 55MB
+2026-06-08T14:27:40.019Z INFO  - 6d2915de9c4e Extracting 2MB / 55MB
+2026-06-08T14:27:41.631Z INFO  - 6d2915de9c4e Extracting 3MB / 55MB
+2026-06-08T14:27:42.640Z INFO  - 6d2915de9c4e Extracting 4MB / 55MB
+2026-06-08T14:27:43.562Z INFO  - 6d2915de9c4e Extracting 5MB / 55MB
+2026-06-08T14:27:44.277Z INFO  - 6d2915de9c4e Extracting 6MB / 55MB
+2026-06-08T14:27:45.325Z INFO  - 6d2915de9c4e Extracting 7MB / 55MB
+2026-06-08T14:27:45.962Z INFO  - 6d2915de9c4e Extracting 9MB / 55MB
+2026-06-08T14:27:46.601Z INFO  - 6d2915de9c4e Extracting 10MB / 55MB
+2026-06-08T14:27:47.031Z INFO  - 6d2915de9c4e Extracting 11MB / 55MB
+2026-06-08T14:27:47.302Z INFO  - 6d2915de9c4e Extracting 11MB / 55MB
+2026-06-08T14:27:47.976Z INFO  - 6d2915de9c4e Extracting 12MB / 55MB
+2026-06-08T14:27:48.525Z INFO  - 6d2915de9c4e Extracting 13MB / 55MB
+2026-06-08T14:27:49.002Z INFO  - 6d2915de9c4e Extracting 14MB / 55MB
+2026-06-08T14:27:49.538Z INFO  - 6d2915de9c4e Extracting 15MB / 55MB
+2026-06-08T14:27:50.273Z INFO  - 6d2915de9c4e Extracting 17MB / 55MB
+2026-06-08T14:27:50.978Z INFO  - 6d2915de9c4e Extracting 18MB / 55MB
+2026-06-08T14:27:51.771Z INFO  - 6d2915de9c4e Extracting 19MB / 55MB
+2026-06-08T14:27:52.313Z INFO  - 6d2915de9c4e Extracting 20MB / 55MB
+2026-06-08T14:27:53.006Z INFO  - 6d2915de9c4e Extracting 21MB / 55MB
+2026-06-08T14:27:53.565Z INFO  - 6d2915de9c4e Extracting 22MB / 55MB
+2026-06-08T14:27:53.826Z INFO  - 6d2915de9c4e Extracting 22MB / 55MB
+2026-06-08T14:27:54.574Z INFO  - 6d2915de9c4e Extracting 23MB / 55MB
+2026-06-08T14:27:55.491Z INFO  - 6d2915de9c4e Extracting 24MB / 55MB
+2026-06-08T14:27:55.727Z INFO  - 6d2915de9c4e Extracting 26MB / 55MB
+2026-06-08T14:27:56.550Z INFO  - 6d2915de9c4e Extracting 27MB / 55MB
+2026-06-08T14:27:57.060Z INFO  - 6d2915de9c4e Extracting 28MB / 55MB
+2026-06-08T14:27:57.461Z INFO  - 6d2915de9c4e Extracting 29MB / 55MB
+2026-06-08T14:27:57.847Z INFO  - 6d2915de9c4e Extracting 30MB / 55MB
+2026-06-08T14:27:58.107Z INFO  - 6d2915de9c4e Extracting 31MB / 55MB
+2026-06-08T14:27:58.589Z INFO  - 6d2915de9c4e Extracting 33MB / 55MB
+2026-06-08T14:27:58.816Z INFO  - 6d2915de9c4e Extracting 34MB / 55MB
+2026-06-08T14:27:59.336Z INFO  - 6d2915de9c4e Extracting 35MB / 55MB
+2026-06-08T14:27:59.628Z INFO  - 6d2915de9c4e Extracting 36MB / 55MB
+2026-06-08T14:27:59.828Z INFO  - 6d2915de9c4e Extracting 37MB / 55MB
+2026-06-08T14:27:59.994Z INFO  - 6d2915de9c4e Extracting 38MB / 55MB
+2026-06-08T14:28:00.487Z INFO  - 6d2915de9c4e Extracting 40MB / 55MB
+2026-06-08T14:28:00.784Z INFO  - 6d2915de9c4e Extracting 41MB / 55MB
+2026-06-08T14:28:01.050Z INFO  - 6d2915de9c4e Extracting 42MB / 55MB
+2026-06-08T14:28:01.738Z INFO  - 6d2915de9c4e Extracting 43MB / 55MB
+2026-06-08T14:28:02.978Z INFO  - 6d2915de9c4e Extracting 44MB / 55MB
+2026-06-08T14:28:03.526Z INFO  - 6d2915de9c4e Extracting 45MB / 55MB
+2026-06-08T14:28:05.140Z INFO  - 6d2915de9c4e Extracting 46MB / 55MB
+2026-06-08T14:28:07.586Z INFO  - 6d2915de9c4e Extracting 47MB / 55MB
+2026-06-08T14:28:09.153Z INFO  - 6d2915de9c4e Extracting 48MB / 55MB
+2026-06-08T14:28:10.048Z INFO  - 6d2915de9c4e Extracting 49MB / 55MB
+2026-06-08T14:28:11.041Z INFO  - 6d2915de9c4e Extracting 50MB / 55MB
+2026-06-08T14:28:12.035Z INFO  - 6d2915de9c4e Extracting 51MB / 55MB
+2026-06-08T14:28:13.513Z INFO  - 6d2915de9c4e Extracting 52MB / 55MB
+2026-06-08T14:28:16.662Z INFO  - 6d2915de9c4e Extracting 55MB / 55MB
+2026-06-08T14:28:17.109Z INFO  - 6d2915de9c4e Pull complete
+2026-06-08T14:28:17.128Z INFO  - ed37f37730ed Extracting 180B / 180B
+2026-06-08T14:28:17.185Z INFO  - ed37f37730ed Extracting 180B / 180B
+2026-06-08T14:28:17.294Z INFO  - ed37f37730ed Pull complete
+2026-06-08T14:28:18.391Z INFO  - 907f1eeb55fc Extracting 8MB / 21MB
+2026-06-08T14:28:18.514Z INFO  - 907f1eeb55fc Extracting 9MB / 21MB
+2026-06-08T14:28:18.809Z INFO  - 907f1eeb55fc Extracting 9MB / 21MB
+2026-06-08T14:28:19.095Z INFO  - 907f1eeb55fc Extracting 11MB / 21MB
+2026-06-08T14:28:19.287Z INFO  - 907f1eeb55fc Extracting 11MB / 21MB
+2026-06-08T14:28:19.674Z INFO  - 907f1eeb55fc Extracting 12MB / 21MB
+2026-06-08T14:28:21.256Z INFO  - 907f1eeb55fc Extracting 12MB / 21MB
+2026-06-08T14:28:22.218Z INFO  - 907f1eeb55fc Extracting 13MB / 21MB
+2026-06-08T14:28:23.809Z INFO  - 907f1eeb55fc Extracting 13MB / 21MB
+2026-06-08T14:28:24.695Z INFO  - 907f1eeb55fc Extracting 14MB / 21MB
+2026-06-08T14:28:25.500Z INFO  - 907f1eeb55fc Extracting 14MB / 21MB
+2026-06-08T14:28:26.687Z INFO  - 907f1eeb55fc Extracting 15MB / 21MB
+2026-06-08T14:28:26.769Z INFO  - 907f1eeb55fc Extracting 15MB / 21MB
+2026-06-08T14:28:28.494Z INFO  - 907f1eeb55fc Extracting 16MB / 21MB
+2026-06-08T14:28:29.271Z INFO  - 907f1eeb55fc Extracting 17MB / 21MB
+2026-06-08T14:28:29.590Z INFO  - 907f1eeb55fc Extracting 17MB / 21MB
+2026-06-08T14:28:30.043Z INFO  - 907f1eeb55fc Extracting 18MB / 21MB
+2026-06-08T14:28:30.799Z INFO  - 907f1eeb55fc Extracting 19MB / 21MB
+2026-06-08T14:28:31.164Z INFO  - 907f1eeb55fc Extracting 19MB / 21MB
+2026-06-08T14:28:32.185Z INFO  - 907f1eeb55fc Extracting 20MB / 21MB
+2026-06-08T14:28:33.473Z INFO  - 907f1eeb55fc Extracting 21MB / 21MB
+2026-06-08T14:28:33.698Z INFO  - 907f1eeb55fc Pull complete
+2026-06-08T14:28:34.008Z INFO  - 5231cfa7d7b9 Extracting 288KB / 6MB
+2026-06-08T14:28:34.804Z INFO  - 5231cfa7d7b9 Extracting 1MB / 6MB
+2026-06-08T14:28:35.299Z INFO  - 5231cfa7d7b9 Extracting 3MB / 6MB
+2026-06-08T14:28:35.616Z INFO  - 5231cfa7d7b9 Extracting 4MB / 6MB
+2026-06-08T14:28:35.765Z INFO  - 5231cfa7d7b9 Extracting 6MB / 6MB
+2026-06-08T14:28:35.844Z INFO  - 5231cfa7d7b9 Pull complete
+2026-06-08T14:28:35.859Z INFO  - 1567f1829806 Extracting 945B / 945B
+2026-06-08T14:28:35.989Z INFO  - 1567f1829806 Extracting 945B / 945B
+2026-06-08T14:28:36.113Z INFO  - 1567f1829806 Pull complete
+2026-06-08T14:28:36.141Z INFO  - 76725de00197 Extracting 1KB / 1KB
+2026-06-08T14:28:36.296Z INFO  - 76725de00197 Extracting 1KB / 1KB
+2026-06-08T14:28:36.440Z INFO  - 76725de00197 Pull complete
+2026-06-08T14:28:36.469Z INFO  - fd6dd4c8d678 Extracting 138B / 138B
+2026-06-08T14:28:36.512Z INFO  - fd6dd4c8d678 Extracting 138B / 138B
+2026-06-08T14:28:36.580Z INFO  - fd6dd4c8d678 Pull complete
+2026-06-08T14:28:36.795Z INFO  - ba0680bad4c6 Extracting 544KB / 67MB
+2026-06-08T14:28:37.186Z INFO  - ba0680bad4c6 Extracting 3MB / 67MB
+2026-06-08T14:28:37.609Z INFO  - ba0680bad4c6 Extracting 5MB / 67MB
+2026-06-08T14:28:37.753Z INFO  - ba0680bad4c6 Extracting 6MB / 67MB
+2026-06-08T14:28:38.108Z INFO  - ba0680bad4c6 Extracting 8MB / 67MB
+2026-06-08T14:28:38.515Z INFO  - ba0680bad4c6 Extracting 9MB / 67MB
+2026-06-08T14:28:38.853Z INFO  - ba0680bad4c6 Extracting 11MB / 67MB
+2026-06-08T14:28:39.219Z INFO  - ba0680bad4c6 Extracting 12MB / 67MB
+2026-06-08T14:28:39.586Z INFO  - ba0680bad4c6 Extracting 12MB / 67MB
+2026-06-08T14:28:40.096Z INFO  - ba0680bad4c6 Extracting 14MB / 67MB
+2026-06-08T14:28:40.237Z INFO  - ba0680bad4c6 Extracting 15MB / 67MB
+2026-06-08T14:28:40.634Z INFO  - ba0680bad4c6 Extracting 16MB / 67MB
+2026-06-08T14:28:41.224Z INFO  - ba0680bad4c6 Extracting 17MB / 67MB
+2026-06-08T14:28:41.658Z INFO  - ba0680bad4c6 Extracting 20MB / 67MB
+2026-06-08T14:28:42.184Z INFO  - ba0680bad4c6 Extracting 23MB / 67MB
+2026-06-08T14:28:42.295Z INFO  - ba0680bad4c6 Extracting 24MB / 67MB
+2026-06-08T14:28:43.741Z INFO  - ba0680bad4c6 Extracting 28MB / 67MB
+2026-06-08T14:28:43.742Z INFO  - ba0680bad4c6 Extracting 29MB / 67MB
+2026-06-08T14:28:43.743Z INFO  - ba0680bad4c6 Extracting 31MB / 67MB
+2026-06-08T14:28:43.743Z INFO  - ba0680bad4c6 Extracting 32MB / 67MB
+2026-06-08T14:28:43.871Z INFO  - ba0680bad4c6 Extracting 34MB / 67MB
+2026-06-08T14:28:44.221Z INFO  - ba0680bad4c6 Extracting 35MB / 67MB
+2026-06-08T14:28:45.143Z INFO  - ba0680bad4c6 Extracting 37MB / 67MB
+2026-06-08T14:28:45.925Z INFO  - ba0680bad4c6 Extracting 40MB / 67MB
+2026-06-08T14:28:46.865Z INFO  - ba0680bad4c6 Extracting 43MB / 67MB
+2026-06-08T14:28:47.122Z INFO  - ba0680bad4c6 Extracting 43MB / 67MB
+2026-06-08T14:28:48.227Z INFO  - ba0680bad4c6 Extracting 45MB / 67MB
+2026-06-08T14:28:48.989Z INFO  - ba0680bad4c6 Extracting 48MB / 67MB
+2026-06-08T14:28:48.990Z INFO  - ba0680bad4c6 Extracting 49MB / 67MB
+2026-06-08T14:28:50.263Z INFO  - ba0680bad4c6 Extracting 54MB / 67MB
+2026-06-08T14:28:50.290Z INFO  - ba0680bad4c6 Extracting 55MB / 67MB
+2026-06-08T14:28:50.907Z INFO  - ba0680bad4c6 Extracting 56MB / 67MB
+2026-06-08T14:28:51.596Z INFO  - ba0680bad4c6 Extracting 60MB / 67MB
+2026-06-08T14:28:51.884Z INFO  - ba0680bad4c6 Extracting 63MB / 67MB
+2026-06-08T14:28:52.058Z INFO  - ba0680bad4c6 Extracting 65MB / 67MB
+2026-06-08T14:28:52.542Z INFO  - ba0680bad4c6 Extracting 67MB / 67MB
+2026-06-08T14:28:52.687Z INFO  - ba0680bad4c6 Pull complete
+2026-06-08T14:28:52.726Z INFO  - d99e5bb954f8 Extracting 1KB / 1KB
+2026-06-08T14:28:52.936Z INFO  - d99e5bb954f8 Extracting 1KB / 1KB
+2026-06-08T14:28:53.031Z INFO  - d99e5bb954f8 Pull complete
+2026-06-08T14:28:53.050Z INFO  - 83466d2000ee Extracting 1KB / 1KB
+2026-06-08T14:28:53.120Z INFO  - 83466d2000ee Extracting 1KB / 1KB
+2026-06-08T14:28:53.253Z INFO  - 83466d2000ee Pull complete
+2026-06-08T14:28:53.264Z INFO  - 38e7a8eef264 Extracting 3KB / 3KB
+2026-06-08T14:28:53.335Z INFO  - 38e7a8eef264 Extracting 3KB / 3KB
+2026-06-08T14:28:53.360Z INFO  - 38e7a8eef264 Pull complete
+2026-06-08T14:28:53.381Z INFO  - 46bd706e5768 Extracting 151B / 151B
+2026-06-08T14:28:53.416Z INFO  - 46bd706e5768 Extracting 151B / 151B
+2026-06-08T14:28:53.438Z INFO  - 46bd706e5768 Pull complete
+2026-06-08T14:28:53.463Z INFO  - 5970507ff8db Extracting 10KB / 10KB
+2026-06-08T14:28:53.493Z INFO  - 5970507ff8db Extracting 10KB / 10KB
+2026-06-08T14:28:53.545Z INFO  - 5970507ff8db Pull complete
+2026-06-08T14:28:53.597Z INFO  - 768bc9ec69ed Extracting 1KB / 1KB
+2026-06-08T14:28:53.658Z INFO  - 768bc9ec69ed Extracting 1KB / 1KB
+2026-06-08T14:28:53.853Z INFO  - 768bc9ec69ed Pull complete
+2026-06-08T14:28:53.874Z INFO  - 68d635433be4 Extracting 270B / 270B
+2026-06-08T14:28:53.977Z INFO  - 68d635433be4 Extracting 270B / 270B
+2026-06-08T14:28:54.048Z INFO  - 68d635433be4 Pull complete
+2026-06-08T14:28:54.085Z INFO  - 79a3f2772577 Extracting 270B / 270B
+2026-06-08T14:28:54.156Z INFO  - 79a3f2772577 Extracting 270B / 270B
+2026-06-08T14:28:54.208Z INFO  - 79a3f2772577 Pull complete
+2026-06-08T14:28:54.329Z INFO  - d302dc955f28 Extracting 125B / 125B
+2026-06-08T14:28:54.354Z INFO  - d302dc955f28 Extracting 125B / 125B
+2026-06-08T14:28:54.382Z INFO  - d302dc955f28 Pull complete
+2026-06-08T14:28:54.390Z INFO  - 0ba523716d9d Extracting 419B / 419B
+2026-06-08T14:28:54.415Z INFO  - 0ba523716d9d Extracting 419B / 419B
+2026-06-08T14:28:54.476Z INFO  - 0ba523716d9d Pull complete
+2026-06-08T14:28:54.486Z INFO  - e7f0f2eee336 Extracting 1KB / 1KB
+2026-06-08T14:28:54.505Z INFO  - e7f0f2eee336 Extracting 1KB / 1KB
+2026-06-08T14:28:54.546Z INFO  - e7f0f2eee336 Pull complete
+2026-06-08T14:28:54.939Z INFO  - f5286372dde5 Extracting 128KB / 1MB
+2026-06-08T14:28:55.160Z INFO  - f5286372dde5 Extracting 448KB / 1MB
+2026-06-08T14:28:55.404Z INFO  - f5286372dde5 Extracting 672KB / 1MB
+2026-06-08T14:28:55.512Z INFO  - f5286372dde5 Extracting 864KB / 1MB
+2026-06-08T14:28:55.622Z INFO  - f5286372dde5 Extracting 1MB / 1MB
+2026-06-08T14:28:55.883Z INFO  - f5286372dde5 Extracting 1MB / 1MB
+2026-06-08T14:28:56.099Z INFO  - f5286372dde5 Extracting 1MB / 1MB
+2026-06-08T14:28:56.241Z INFO  - f5286372dde5 Extracting 1MB / 1MB
+2026-06-08T14:28:56.396Z INFO  - f5286372dde5 Extracting 1MB / 1MB
+2026-06-08T14:28:56.492Z INFO  - f5286372dde5 Pull complete
+2026-06-08T14:28:56.525Z INFO  - 0c1b62ff2d17 Extracting 134B / 134B
+2026-06-08T14:28:56.637Z INFO  - 0c1b62ff2d17 Extracting 134B / 134B
+2026-06-08T14:28:56.733Z INFO  - 0c1b62ff2d17 Pull complete
+2026-06-08T14:28:56.773Z INFO  -  Digest: sha256:f0fb54be41532eaf65b15576b758a76e614f8d4d7b7d90671c2e8e8a38f2c5b9
+2026-06-08T14:28:56.788Z INFO  -  Status: Downloaded newer image for 10.1.0.5:13209/appsvc/node:22-lts_20260504.4.tuxprod
+2026-06-08T14:28:56.868Z INFO  - Pull Image successful, Time taken: 150 Seconds
+2026-06-08T14:28:57.469Z INFO  - Starting container for site
+2026-06-08T14:28:57.470Z INFO  - docker run -d --expose=8080 --name cloudtask-jj_0_ab34d254 -e WEBSITE_USE_DIAGNOSTIC_SERVER=true -e WEBSITE_SITE_NAME=cloudtask-JJ -e WEBSITE_AUTH_ENABLED=False -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 appsvc/node:22-lts_20260504.4.tuxprod 
+2026-06-08T14:28:57.471Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:29:01.844Z INFO  - Initiating warmup request to container cloudtask-jj_0_ab34d254_msiProxy for site cloudtask-jj
+2026-06-08T14:29:02.302Z INFO  - Container cloudtask-jj_0_ab34d254_msiProxy for site cloudtask-jj initialized successfully and is ready to serve requests.
+2026-06-08T14:29:02.307Z INFO  - Initiating warmup request to container cloudtask-jj_0_ab34d254 for site cloudtask-jj
+2026-06-08T14:29:20.951Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_ab34d254. Elapsed time = 19.1465598 sec
+2026-06-08T14:29:39.774Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_ab34d254. Elapsed time = 37.9682353 sec
+2026-06-08T14:29:43.580Z ERROR - Container cloudtask-jj_0_ab34d254 for site cloudtask-jj has exited, failing site start
+2026-06-08T14:29:43.660Z ERROR - Container cloudtask-jj_0_ab34d254 didn't respond to HTTP pings on port: 8080. Failing site start. See container logs for debugging.
+2026-06-08T14:29:43.855Z INFO  - Stopping site cloudtask-jj because it failed during startup.
+2026-06-08T14:29:58.5404033Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:30:03.5236461Z State: Starting, Action: StartingMsiContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:30:25.6399888Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:30:25.6402464Z Container start method called.
+2026-06-08T14:30:25.6403453Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.4:13209/appsvc/node:22-lts_20260504.4.tuxprod for cloudtask-jj., DetailsLevel: INFO
+2026-06-08T14:30:25.6404694Z Establishing network.
+2026-06-08T14:30:25.6406519Z Pulling image: appsvc/node:22-lts_20260504.4.tuxprod.
+2026-06-08T14:30:26.0043610Z Image appsvc/node:22-lts_20260504.4.tuxprod is pulled from registry 10.1.0.4:13209
+2026-06-08T14:30:26.0089735Z Container is starting.
+2026-06-08T14:30:26.0095159Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for cloudtask-jj., DetailsLevel: INFO
+2026-06-08T14:30:26.0098277Z Establishing user namespace if not established already.
+2026-06-08T14:30:26.0100725Z Establishing network if not established already.
+2026-06-08T14:30:26.0102807Z Mounting volumes.
+2026-06-08T14:30:26.0118235Z Nested mountpoint 
+2026-06-08T14:30:26.0378739Z Nested mountpoint volatile/logs
+2026-06-08T14:30:26.0580876Z Nested mountpoint 
+2026-06-08T14:30:26.1258047Z Nested mountpoint 
+2026-06-08T14:30:26.1636087Z Nested mountpoint 
+2026-06-08T14:30:26.1938436Z Nested mountpoint 
+2026-06-08T14:30:26.5983983Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for cloudtask-jj. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-06-08T14:30:26.5989722Z Creating container.
+2026-06-08T14:30:26.6061517Z Creating pipes for streaming container io.
+2026-06-08T14:30:26.6076403Z Creating stdout named pipe at /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stdout_144c790268ec4d33bf26c52743ecc179.
+2026-06-08T14:30:26.6087615Z Successfully created stdout named pipe at: /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stdout_144c790268ec4d33bf26c52743ecc179.
+2026-06-08T14:30:26.6162485Z Opening named pipe /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stdout_144c790268ec4d33bf26c52743ecc179 for reading in non-blocking mode.
+2026-06-08T14:30:26.6172858Z Successfully opened named pipe: /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stdout_144c790268ec4d33bf26c52743ecc179.
+2026-06-08T14:30:26.6174835Z Successfully removed non-blocking flag from /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stdout_144c790268ec4d33bf26c52743ecc179.
+2026-06-08T14:30:26.6180996Z Creating stderr named pipe at /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stderr_6ca376bbfb214522bf082feeb2615e9e.
+2026-06-08T14:30:26.6256962Z Successfully created stderr named pipe at: /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stderr_6ca376bbfb214522bf082feeb2615e9e.
+2026-06-08T14:30:26.6258188Z Opening named pipe /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stderr_6ca376bbfb214522bf082feeb2615e9e for reading in non-blocking mode.
+2026-06-08T14:30:26.6259426Z Successfully opened named pipe: /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stderr_6ca376bbfb214522bf082feeb2615e9e.
+2026-06-08T14:30:26.6260545Z Successfully removed non-blocking flag from /podr/container/pipe/3ddf755b5aa3_cloudtask-jj/stderr_6ca376bbfb214522bf082feeb2615e9e.
+2026-06-08T14:30:26.6266626Z Creating container with image: appsvc/node:22-lts_20260504.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:22-lts_20260504.4.tuxprod
+2026-06-08T14:30:27.3898659Z Starting container: 3ddf755b5aa3_cloudtask-jj.
+2026-06-08T14:30:27.5340514Z Starting watchers and probes.
+2026-06-08T14:30:27.5531213Z Starting metrics collection.
+2026-06-08T14:30:27.5540051Z Container is running.
+2026-06-08T14:30:27.5547319Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container cloudtask-jj successfully created and is running., DetailsLevel: INFO
+2026-06-08T14:30:27.6436069Z Container start method finished after 1993 ms.
+2026-06-08T14:30:27.6615131Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container cloudtask-jj successfully created and is running., DetailsLevel: INFO
+2026-06-08T14:30:27.6616348Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-06-08T14:31:08.8661513Z Container has finished running with exit code: 1.
+2026-06-08T14:31:08.8676748Z Container is terminating. Grace period: 5 seconds.
+2026-06-08T14:31:08.8776202Z Stop and delete container. Retry count = 0
+2026-06-08T14:31:08.8787293Z Stopping container: 3ddf755b5aa3_cloudtask-jj.
+2026-06-08T14:31:09.0225881Z Deleting container: 3ddf755b5aa3_cloudtask-jj. Retry count = 0
+2026-06-08T14:31:09.3195749Z Container spec TerminationMessagePolicy  path 
+2026-06-08T14:31:09.3198952Z Container is terminated. Total time elapsed: 451 ms.
+2026-06-08T14:31:09.3210823Z Site container: cloudtask-jj terminated during site startup.
+2026-06-08T14:31:09.3484336Z State: Stopping, Action: CancellingStartup, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:31:09.3736476Z Site startup probe failed after 41.6676821 seconds.
+2026-06-08T14:31:09.5612691Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:31:09, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:31:09.5981530Z Failed to start site. Revert by stopping site.
+2026-06-08T14:31:09.5984839Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:31:09, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:31:09.5999371Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:31:09, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:31:10.0548281Z Site container: cloudtask-jj_managedIdentity terminated during site startup.
+2026-06-08T14:31:10.0550999Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:31:09, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:31:10.0553465Z Site: cloudtask-jj stopped.
+2026-06-08T14:31:15.150Z INFO  - Pulling image: mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:31:15.415Z INFO  - stage2 Pulling from appsvc/msitokenservice
+2026-06-08T14:31:15.489Z INFO  -  Digest: sha256:87e292c11a9f1b68dcbfe9785ceca58e44e366f163f7fbf2ad2fb1e6c13fde18
+2026-06-08T14:31:15.491Z INFO  -  Status: Image is up to date for mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:31:15.510Z INFO  - Pull Image successful, Time taken: 0 Seconds
+2026-06-08T14:31:15.673Z INFO  - Starting container for site
+2026-06-08T14:31:15.673Z INFO  - docker run -d --expose=8081 --name cloudtask-jj_0_c343d21c_msiProxy -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 mcr.microsoft.com/appsvc/msitokenservice:stage2 
+2026-06-08T14:31:15.681Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:31:30.521Z INFO  - Starting container for site
+2026-06-08T14:31:30.522Z INFO  - docker run -d --expose=8080 --name cloudtask-jj_0_c343d21c -e WEBSITE_USE_DIAGNOSTIC_SERVER=true -e WEBSITE_SITE_NAME=cloudtask-JJ -e WEBSITE_AUTH_ENABLED=False -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 appsvc/node:22-lts_20260504.4.tuxprod 
+2026-06-08T14:31:30.522Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:31:34.700Z INFO  - Initiating warmup request to container cloudtask-jj_0_c343d21c_msiProxy for site cloudtask-jj
+2026-06-08T14:31:34.790Z INFO  - Container cloudtask-jj_0_c343d21c_msiProxy for site cloudtask-jj initialized successfully and is ready to serve requests.
+2026-06-08T14:31:34.790Z INFO  - Initiating warmup request to container cloudtask-jj_0_c343d21c for site cloudtask-jj
+2026-06-08T14:31:53.985Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_c343d21c. Elapsed time = 19.2845325 sec
+2026-06-08T14:32:15.629Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_c343d21c. Elapsed time = 40.9289289 sec
+2026-06-08T14:32:34.980Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_c343d21c. Elapsed time = 60.2798534 sec
+2026-06-08T14:32:42.275Z ERROR - Container cloudtask-jj_0_c343d21c for site cloudtask-jj has exited, failing site start
+2026-06-08T14:32:42.432Z ERROR - Container cloudtask-jj_0_c343d21c didn't respond to HTTP pings on port: 8080. Failing site start. See container logs for debugging.
+2026-06-08T14:32:42.674Z INFO  - Stopping site cloudtask-jj because it failed during startup.
+2026-06-08T14:32:53.005Z INFO  - Pulling image: mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:32:54.230Z INFO  - stage2 Pulling from appsvc/msitokenservice
+2026-06-08T14:32:54.490Z INFO  -  Digest: sha256:87e292c11a9f1b68dcbfe9785ceca58e44e366f163f7fbf2ad2fb1e6c13fde18
+2026-06-08T14:32:54.505Z INFO  -  Status: Image is up to date for mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:32:54.572Z INFO  - Pull Image successful, Time taken: 1 Seconds
+2026-06-08T14:32:55.300Z INFO  - Starting container for site
+2026-06-08T14:32:55.308Z INFO  - docker run -d --expose=8081 --name cloudtask-jj_0_bbfdca0b_msiProxy -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 mcr.microsoft.com/appsvc/msitokenservice:stage2 
+2026-06-08T14:32:55.326Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:33:15.455Z INFO  - Starting container for site
+2026-06-08T14:33:15.457Z INFO  - docker run -d --expose=8080 --name cloudtask-jj_0_bbfdca0b -e WEBSITE_USE_DIAGNOSTIC_SERVER=true -e WEBSITE_SITE_NAME=cloudtask-JJ -e WEBSITE_AUTH_ENABLED=False -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 appsvc/node:22-lts_20260504.4.tuxprod 
+2026-06-08T14:33:15.463Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:33:22.864Z INFO  - Initiating warmup request to container cloudtask-jj_0_bbfdca0b_msiProxy for site cloudtask-jj
+2026-06-08T14:33:23.294Z INFO  - Container cloudtask-jj_0_bbfdca0b_msiProxy for site cloudtask-jj initialized successfully and is ready to serve requests.
+2026-06-08T14:33:23.326Z INFO  - Initiating warmup request to container cloudtask-jj_0_bbfdca0b for site cloudtask-jj
+2026-06-08T14:33:43.607Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_bbfdca0b. Elapsed time = 20.7430858 sec
+2026-06-08T14:34:03.044Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_bbfdca0b. Elapsed time = 40.1797908 sec
+2026-06-08T14:34:19.924Z ERROR - Container cloudtask-jj_0_bbfdca0b for site cloudtask-jj has exited, failing site start
+2026-06-08T14:34:19.983Z ERROR - Container cloudtask-jj_0_bbfdca0b didn't respond to HTTP pings on port: 8080. Failing site start. See container logs for debugging.
+2026-06-08T14:34:20.063Z INFO  - Stopping site cloudtask-jj because it failed during startup.
+2026-06-08T14:34:27.778Z INFO  - Pulling image: mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:34:28.486Z INFO  - stage2 Pulling from appsvc/msitokenservice
+2026-06-08T14:34:28.621Z INFO  -  Digest: sha256:87e292c11a9f1b68dcbfe9785ceca58e44e366f163f7fbf2ad2fb1e6c13fde18
+2026-06-08T14:34:28.630Z INFO  -  Status: Image is up to date for mcr.microsoft.com/appsvc/msitokenservice:stage2
+2026-06-08T14:34:28.657Z INFO  - Pull Image successful, Time taken: 0 Seconds
+2026-06-08T14:34:29.141Z INFO  - Starting container for site
+2026-06-08T14:34:29.143Z INFO  - docker run -d --expose=8081 --name cloudtask-jj_0_1192f635_msiProxy -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 mcr.microsoft.com/appsvc/msitokenservice:stage2 
+2026-06-08T14:34:29.153Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:34:44.719Z INFO  - Starting container for site
+2026-06-08T14:34:44.728Z INFO  - docker run -d --expose=8080 --name cloudtask-jj_0_1192f635 -e WEBSITE_USE_DIAGNOSTIC_SERVER=true -e WEBSITE_SITE_NAME=cloudtask-JJ -e WEBSITE_AUTH_ENABLED=False -e WEBSITE_ROLE_INSTANCE_ID=0 -e WEBSITE_HOSTNAME=cloudtask-jj.azurewebsites.net -e WEBSITE_INSTANCE_ID=6fc21e3b944bba27cfbaf13ad23b803853d91ad898fbec455f8c58341d539953 appsvc/node:22-lts_20260504.4.tuxprod 
+2026-06-08T14:34:44.731Z INFO  - Logging is not enabled for this container.
+Please use https://aka.ms/linux-diagnostics to enable logging to see container logs here.
+2026-06-08T14:34:48.411Z INFO  - Initiating warmup request to container cloudtask-jj_0_1192f635_msiProxy for site cloudtask-jj
+2026-06-08T14:34:48.516Z INFO  - Container cloudtask-jj_0_1192f635_msiProxy for site cloudtask-jj initialized successfully and is ready to serve requests.
+2026-06-08T14:34:48.535Z INFO  - Initiating warmup request to container cloudtask-jj_0_1192f635 for site cloudtask-jj
+2026-06-08T14:35:06.643Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_1192f635. Elapsed time = 18.2320532 sec
+2026-06-08T14:35:24.654Z INFO  - Waiting for response to warmup request for container cloudtask-jj_0_1192f635. Elapsed time = 36.2426478 sec
+2026-06-08T14:35:31.404Z ERROR - Container cloudtask-jj_0_1192f635 for site cloudtask-jj has exited, failing site start
+2026-06-08T14:35:31.442Z ERROR - Container cloudtask-jj_0_1192f635 didn't respond to HTTP pings on port: 8080. Failing site start. See container logs for debugging.
+2026-06-08T14:35:31.689Z INFO  - Stopping site cloudtask-jj because it failed during startup.
+2026-06-08T14:38:06.8823669Z State: Starting, Action: EstablishingSiteNetworks, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:38:10.6514350Z State: Starting, Action: StartingMsiContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:38:30.0365927Z State: Starting, Action: StartingSiteContainers, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: , DetailsLevel: INFO
+2026-06-08T14:38:30.0526016Z Container start method called.
+2026-06-08T14:38:30.0549189Z State: Starting, Action: PullingImage, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pulling image 10.1.0.4:13209/appsvc/node:22-lts_20260504.4.tuxprod for cloudtask-jj., DetailsLevel: INFO
+2026-06-08T14:38:30.0560779Z Establishing network.
+2026-06-08T14:38:30.0666724Z Pulling image: appsvc/node:22-lts_20260504.4.tuxprod.
+2026-06-08T14:38:30.2661186Z Container is starting.
+2026-06-08T14:38:30.2666102Z State: Starting, Action: MountingVolumes, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Mounting volumes for cloudtask-jj., DetailsLevel: INFO
+2026-06-08T14:38:30.2668128Z Establishing user namespace if not established already.
+2026-06-08T14:38:30.2673295Z Establishing network if not established already.
+2026-06-08T14:38:30.2734094Z Mounting volumes.
+2026-06-08T14:38:30.2738797Z Nested mountpoint 
+2026-06-08T14:38:30.3415400Z Nested mountpoint volatile/logs
+2026-06-08T14:38:30.3666747Z Nested mountpoint 
+2026-06-08T14:38:30.3849155Z Nested mountpoint 
+2026-06-08T14:38:30.4017193Z Nested mountpoint 
+2026-06-08T14:38:30.6748381Z Nested mountpoint 
+2026-06-08T14:38:30.9845241Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Finished pulling container image and mounting volumes for cloudtask-jj. Allocatinng the rest of the container resources to finish container creation., DetailsLevel: INFO
+2026-06-08T14:38:30.9846683Z Creating container.
+2026-06-08T14:38:30.9847779Z Creating pipes for streaming container io.
+2026-06-08T14:38:30.9848942Z Creating stdout named pipe at /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stdout_ed862d2175054d4bb98362b97a754d1c.
+2026-06-08T14:38:30.9851380Z Successfully created stdout named pipe at: /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stdout_ed862d2175054d4bb98362b97a754d1c.
+2026-06-08T14:38:30.9852393Z Opening named pipe /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stdout_ed862d2175054d4bb98362b97a754d1c for reading in non-blocking mode.
+2026-06-08T14:38:30.9934617Z Successfully opened named pipe: /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stdout_ed862d2175054d4bb98362b97a754d1c.
+2026-06-08T14:38:30.9937061Z Successfully removed non-blocking flag from /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stdout_ed862d2175054d4bb98362b97a754d1c.
+2026-06-08T14:38:30.9939328Z Creating stderr named pipe at /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stderr_5e2b0dbc4b0449c8bbbbc3e8ad9d07b4.
+2026-06-08T14:38:30.9958780Z Successfully created stderr named pipe at: /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stderr_5e2b0dbc4b0449c8bbbbc3e8ad9d07b4.
+2026-06-08T14:38:30.9960379Z Opening named pipe /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stderr_5e2b0dbc4b0449c8bbbbc3e8ad9d07b4 for reading in non-blocking mode.
+2026-06-08T14:38:30.9961864Z Successfully opened named pipe: /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stderr_5e2b0dbc4b0449c8bbbbc3e8ad9d07b4.
+2026-06-08T14:38:30.9962895Z Successfully removed non-blocking flag from /podr/container/pipe/1fcb401f8b72_cloudtask-jj/stderr_5e2b0dbc4b0449c8bbbbc3e8ad9d07b4.
+2026-06-08T14:38:30.9964524Z Creating container with image: appsvc/node:22-lts_20260504.4.tuxprod from registry: 10.1.0.4:13209 and fully qualified image name: 10.1.0.4:13209/appsvc/node:22-lts_20260504.4.tuxprod
+2026-06-08T14:38:31.6511741Z Starting container: 1fcb401f8b72_cloudtask-jj.
+2026-06-08T14:38:31.7408498Z Starting watchers and probes.
+2026-06-08T14:38:31.7484832Z Starting metrics collection.
+2026-06-08T14:38:31.7492574Z Container is running.
+2026-06-08T14:38:31.7511725Z State: Starting, Action: CreatingContainer, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container cloudtask-jj successfully created and is running., DetailsLevel: INFO
+2026-06-08T14:38:32.0720656Z Container start method finished after 2019 ms.
+2026-06-08T14:38:32.0723298Z State: Starting, Action: InitiatingSiteWarmUpProbe, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Container cloudtask-jj successfully created and is running., DetailsLevel: INFO
+2026-06-08T14:38:32.0723552Z State: Starting, Action: WaitingForSiteWarmUpProbeSuccess, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Pinging warmup path to ensure container is ready to receive requests., DetailsLevel: INFO
+2026-06-08T14:39:15.0758244Z Container has finished running with exit code: 1.
+2026-06-08T14:39:15.0809322Z Container is terminating. Grace period: 5 seconds.
+2026-06-08T14:39:15.0910802Z Stop and delete container. Retry count = 0
+2026-06-08T14:39:15.0976190Z Stopping container: 1fcb401f8b72_cloudtask-jj.
+2026-06-08T14:39:15.2430407Z Deleting container: 1fcb401f8b72_cloudtask-jj. Retry count = 0
+2026-06-08T14:39:15.5977234Z Container spec TerminationMessagePolicy  path 
+2026-06-08T14:39:15.6009274Z Container is terminated. Total time elapsed: 519 ms.
+2026-06-08T14:39:15.6058644Z Site container: cloudtask-jj terminated during site startup.
+2026-06-08T14:39:15.6079118Z State: Stopping, Action: CancellingStartup, LastError: , LastErrorTimestamp: 01/01/0001 00:00:00, LastErrorDetails: , Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:39:15.6421047Z Site startup probe failed after 43.5188708 seconds.
+2026-06-08T14:39:15.8459578Z State: Stopping, Action: CancellingStartup, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:39:15, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:39:15.8779527Z Failed to start site. Revert by stopping site.
+2026-06-08T14:39:15.8865082Z State: Stopping, Action: StoppingSite, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:39:15, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:39:15.8928961Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:39:15, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:39:16.3764951Z Site container: cloudtask-jj_managedIdentity terminated during site startup.
+2026-06-08T14:39:16.3770795Z State: Stopping, Action: StoppingSiteContainers, LastError: ContainerTimeout, LastErrorTimestamp: 06/08/2026 14:39:15, LastErrorDetails: Container did not start within expected time limit of 230s. Please inspect your container logs for more details., Details: Site container: cloudtask-jj terminated during site startup. Cancelling site startup., DetailsLevel: ERR
+2026-06-08T14:39:16.3772710Z Site: cloudtask-jj stopped.
